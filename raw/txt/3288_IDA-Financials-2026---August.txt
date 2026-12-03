@@ -1,0 +1,44 @@
+                                                  General
+                                        Bank of Dade General Account
+                                                August 2026
+Beginning balance                                                                           ($   505,233.69)
+             Greatbatch LTD             Rent                              ($    1,562.68)
+             Green Logging              Project Hilltop Tree Cutting      ($    6,601.49)
+             Green Logging              Project Hilltop Tree Cutting      ($    8,914.82)
+             Bank of Dade               Interest                          ($       42.09)
+  Credits                                                                                   ($     17,121.08)
+
+
+
+
+             Dade County Commission     1/2 Year Services                 ($   17,500.00)
+
+   Debits                                                                                   ($     17,500.00)
+
+
+Closing Balance                                                                             ($    504,854.77)
+
+                                                Construction
+                                      Bank of Dade Construction Account
+                                                August 2026
+Beginning balance                                                                           ($    77,956.12)
+              Bank of Dade              Interest                          ($        4.32)
+Credits                                                                                     ($          4.32)
+
+             Dade County Commission     Invoice for Logging Road          ($   32,290.53)
+Debits                                                                                      ($     32,290.53)
+
+Closing Balance                                                                             ($     45,669.91)
+
+                                                 Grant
+                                       Bank of Dade Grant Account
+                                              August 2026
+Beginning balance                                                                           ($          -   )
+
+Credits                                                                                     ($           - )
+
+
+Debits                                                                                      ($           - )
+
+Closing Balance                                                                             ($          -   )
+

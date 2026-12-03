@@ -1,0 +1,22 @@
+direction,pattern,category
+in,Funds transfer|IDA Funds,Moved between IDA accounts
+in,Line of Credit Draw,Borrowed on the line of credit
+in,SPLOST,SPLOST money from the county
+in,PILOT,Payments in lieu of taxes
+in,Hilltop|Green Logg,Timber sales (Project Hilltop)
+in,land sale,Land sales
+in,Rent,Rent from tenants
+in,Interest,Bank interest
+out,Funds transfer,Moved between IDA accounts
+out,Purchase Property,Land purchases
+out,Pavement|water line|water connection|logging road|Gravel,"Roads, water and site work"
+out,Pape|Survey,Engineering and surveys
+out,1/2 Year|semi-annual,Payments to the county for services
+out,Legal|Professional fees|Back,"Legal, staff and accounting"
+out,Landlord|maintenance|Fire,Building upkeep
+out,Insurance|Premium,Insurance
+out,JDA|Dues|membership,Dues and memberships
+out,Placer|billboard|Drone|Sponsorship,Marketing and sponsorships
+out,Board Compensation|Reimbursement for TV,Board pay and reimbursements
+out,Telephone|land line|Phone|PO Box|Rent for Office|Bank Charge|Line of Credit Renewal|Sign|Inv\. 00087|Bottom Dollar,"Office, phone and bank fees"
+out,Line of Credit Payment|LOC Payment|Loan Payment,Paid back on the line of credit

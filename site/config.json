@@ -1,0 +1,20 @@
+{
+  "title": "Dade County IDA: Where the Money Goes",
+  "jurisdiction": "Dade County, Georgia",
+  "notice": "Built from the Industrial Development Authority's monthly financial sheets on the county website. Not an official county website.",
+  "credit": {
+    "text": "Built by Daniel Lambert",
+    "link_text": "www.sociomagicka.com",
+    "url": "https://sociomagicka.com/"
+  },
+  "data": {
+    "ledger": "data/ledger.csv",
+    "months": "data/months.csv"
+  },
+  "sources": [
+    {
+      "label": "County Document Center, where the IDA posts its financials, agendas and minutes",
+      "url": "https://www.dadecounty-ga.gov/DocumentCenter"
+    }
+  ]
+}

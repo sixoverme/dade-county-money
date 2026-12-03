@@ -1,0 +1,44 @@
+                                                       General
+                                             Bank of Dade General Account
+                                                      April 2026
+Beginning balance                                                                               ($   464,929.28)
+              Green Logging LLC              Project Hilltop Tree Cutting      ($     4,621.86)
+              Greatbatch LTD                 Rent                              ($     1,562.88)
+              Green Logging LLC              Project Hilltop Tree Cutting      ($     3,369.52)
+              Green Logging LLC              Project Hilltop Tree Cutting      ($     4,785.63)
+  Credits                                                                                       ($     22,526.61)
+              Green Logging LLC              Project Hilltop Tree Cutting      ($       431.50)
+              CommonSpirit                   Rent                              ($     6,154.34)
+              Greatbatch LTD                 Rent                              ($     1,562.68)
+              Bank of Dade                   Interest                          ($        38.20)
+              Chattanooga Fire               Yearly Fire Protection            ($       225.00)
+              Dade County Comission          JDA Fees                          ($     6,653.00)
+   Debits     Dade County Comission          Gravel for logging road           ($     8,800.00) ($     22,208.00)
+              Dade County Public Library     Career Center Sponsorship         ($     6,500.00)
+              Selective Insurance            Insurance                         ($        30.00)
+Closing Balance                                                                                 ($    465,247.89)
+
+                                                     Construction
+                                           Bank of Dade Construction Account
+                                                      April 2026
+Beginning balance                                                                               ($   273,042.39)
+              Bank of Dade                   Interest                          ($        10.70)
+Credits                                                                                         ($    250,010.70)
+              Bank of Dade                   Line of Credit Draw               ($   250,000.00)
+              First Choice Title Inc.        Purchase Property                 ($   501,787.90)
+Debits        Dade County Commission         Inv. 00087                        ($       891.08) ($    502,678.98)
+
+Closing Balance                                                                                 ($     20,374.11)
+
+                                                       Grant
+                                            Bank of Dade Grant Account
+                                                     April 2026
+Beginning balance                                                                               ($          -   )
+
+Credits                                                                                         ($           - )
+
+
+Debits                                                                                          ($           - )
+
+Closing Balance                                                                                 ($          -   )
+

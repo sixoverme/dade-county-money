@@ -1,0 +1,49 @@
+DADE COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY
+General Ledger and Bank Reconciliation
+
+
+
+                                        October, 2024
+
+
+
+                                         General
+                              Bank of Dade General Account
+
+
+  Beginning balance                                                            253,244.28
+
+  Credits   Check     CHI Memorial          Rent                   5,825.63
+            Check     Integer               Rent                   1,414.40
+            Check     Integer               Rent - 1 acre lot      1,000.00
+            Check     Integer               PILOT 2023            24,846.51
+            Check     Integer               Rent                   1,414.40     34,524.73
+            Credit    Bank of Dade          Interest                  23.79
+  Debits    3726      Chatt. Fire Prot.     Landlord services        465.00
+            3731      Trenton Telephone     Land line                 43.24
+            3732      Alex McAlpin          Drone footage            300.00
+
+                                                                                   808.24
+
+  Closing Balance                                                              286,960.77
+
+
+
+                                       Construction
+                            Bank of Dade Construction Account
+
+
+  Beginning balance                                                            330,602.03
+
+  Credits
+            Credit    Bank of Dade          Interest                   26.28        26.28
+  Debits    1005      Reeves Heating        Landlord Services       7,958.00
+                                            Capital Improvement
+                                            Adjustment to Basis
+            1006      City of Trenton       Pavement              160,000.00
+                                            Highland Drive                     167,958.00
+
+
+
+  Closing Balance                                                              162,670.31
+

@@ -1,0 +1,223 @@
+line_id,month,account,direction,ref,payee,memo,amount,doc_id,source_url
+2024-06-C01,2024-06,Construction,in,Deposit,Dade County,SPLOST funds,177954.70,2419,https://www.dadecounty-ga.gov/DocumentCenter/View/2419
+2024-06-C02,2024-06,Construction,in,Credit,Bank of Dade,Interest,24.87,2419,https://www.dadecounty-ga.gov/DocumentCenter/View/2419
+2024-06-C03,2024-06,Construction,out,5002,Dade County Commission,Trenton Pressing water connection Invoice 8620,38250.29,2419,https://www.dadecounty-ga.gov/DocumentCenter/View/2419
+2024-06-C04,2024-06,Construction,out,5003,Dade County IDA,Funds transfer (Reimbursement),60000.00,2419,https://www.dadecounty-ga.gov/DocumentCenter/View/2419
+2024-06-C05,2024-06,Construction,out,5004,City of Trenton,Trenton Pressing water line,62050.41,2419,https://www.dadecounty-ga.gov/DocumentCenter/View/2419
+2024-06-G01,2024-06,General,in,Check,IDA Funds transfer,Reimbursement,60000.00,2419,https://www.dadecounty-ga.gov/DocumentCenter/View/2419
+2024-06-G02,2024-06,General,in,Check,CHI Memorial,Rent,5825.63,2419,https://www.dadecounty-ga.gov/DocumentCenter/View/2419
+2024-06-G03,2024-06,General,in,Credit,Bank of Dade,Interest,17.59,2419,https://www.dadecounty-ga.gov/DocumentCenter/View/2419
+2024-06-G04,2024-06,General,out,3723,Trenton Telephone,land line,43.24,2419,https://www.dadecounty-ga.gov/DocumentCenter/View/2419
+2024-06-G05,2024-06,General,out,3725,Professional fees,,8117.50,2419,https://www.dadecounty-ga.gov/DocumentCenter/View/2419
+2024-07-C01,2024-07,Construction,in,Credit,Bank of Dade,Interest,22.81,2418,https://www.dadecounty-ga.gov/DocumentCenter/View/2418
+2024-07-C02,2024-07,Construction,out,1002,Reeves Heating & Air,CHI Memorial maintenance,9957.00,2418,https://www.dadecounty-ga.gov/DocumentCenter/View/2418
+2024-07-G01,2024-07,General,in,Check,Integer,Rent,1414.40,2418,https://www.dadecounty-ga.gov/DocumentCenter/View/2418
+2024-07-G02,2024-07,General,in,Credit,Bank of Dade,Interest,20.65,2418,https://www.dadecounty-ga.gov/DocumentCenter/View/2418
+2024-07-G03,2024-07,General,out,3724,William A. Back,Fees,2625.00,2418,https://www.dadecounty-ga.gov/DocumentCenter/View/2418
+2024-08-C01,2024-08,Construction,in,Check,CIM,Proceeds of land sale,70000.00,2525,https://www.dadecounty-ga.gov/DocumentCenter/View/2525
+2024-08-C02,2024-08,Construction,in,Credit,Bank of Dade,Interest,22.51,2525,https://www.dadecounty-ga.gov/DocumentCenter/View/2525
+2024-08-G01,2024-08,General,in,Check,Integer,Rent,1414.40,2525,https://www.dadecounty-ga.gov/DocumentCenter/View/2525
+2024-08-G02,2024-08,General,in,Check,CHI Memorial,Rent,5825.63,2525,https://www.dadecounty-ga.gov/DocumentCenter/View/2525
+2024-08-G03,2024-08,General,in,Check,CHI Memorial,Rent,5825.63,2525,https://www.dadecounty-ga.gov/DocumentCenter/View/2525
+2024-08-G04,2024-08,General,in,Credit,Bank of Dade,Interest,21.44,2525,https://www.dadecounty-ga.gov/DocumentCenter/View/2525
+2024-08-G05,2024-08,General,out,3722,William Back,IDA Meals -- Reimbursement,88.97,2525,https://www.dadecounty-ga.gov/DocumentCenter/View/2525
+2024-08-G06,2024-08,General,out,3728,Dade County Commission,Placer AI,7500.00,2525,https://www.dadecounty-ga.gov/DocumentCenter/View/2525
+2024-08-G07,2024-08,General,out,3729,Trenton Telephone,Land line,43.24,2525,https://www.dadecounty-ga.gov/DocumentCenter/View/2525
+2024-09-C01,2024-09,Construction,in,Credit,Bank of Dade,Interest,27.17,2525,https://www.dadecounty-ga.gov/DocumentCenter/View/2525
+2024-09-G01,2024-09,General,in,Check,CHI Memorial,Rent,5825.63,2525,https://www.dadecounty-ga.gov/DocumentCenter/View/2525
+2024-09-G02,2024-09,General,in,Check,Integer,Rent,1414.40,2525,https://www.dadecounty-ga.gov/DocumentCenter/View/2525
+2024-09-G03,2024-09,General,in,Credit,Bank of Dade,Interest,20.77,2525,https://www.dadecounty-ga.gov/DocumentCenter/View/2525
+2024-09-G04,2024-09,General,out,3727,W.J. O’Neil Co.,Landlord services,2892.03,2525,https://www.dadecounty-ga.gov/DocumentCenter/View/2525
+2024-10-C01,2024-10,Construction,in,Credit,Bank of Dade,Interest,26.28,2499,https://www.dadecounty-ga.gov/DocumentCenter/View/2499
+2024-10-C02,2024-10,Construction,out,1005,Reeves Heating,Landlord Services Capital Improvement Adjustment to Basis,7958.00,2499,https://www.dadecounty-ga.gov/DocumentCenter/View/2499
+2024-10-C03,2024-10,Construction,out,1006,City of Trenton,Pavement Highland Drive,160000.00,2499,https://www.dadecounty-ga.gov/DocumentCenter/View/2499
+2024-10-G01,2024-10,General,in,Check,CHI Memorial,Rent,5825.63,2499,https://www.dadecounty-ga.gov/DocumentCenter/View/2499
+2024-10-G02,2024-10,General,in,Check,Integer,Rent,1414.40,2499,https://www.dadecounty-ga.gov/DocumentCenter/View/2499
+2024-10-G03,2024-10,General,in,Check,Integer,Rent - 1 acre lot,1000.00,2499,https://www.dadecounty-ga.gov/DocumentCenter/View/2499
+2024-10-G04,2024-10,General,in,Check,Integer,PILOT 2023,24846.51,2499,https://www.dadecounty-ga.gov/DocumentCenter/View/2499
+2024-10-G05,2024-10,General,in,Check,Integer,Rent,1414.40,2499,https://www.dadecounty-ga.gov/DocumentCenter/View/2499
+2024-10-G06,2024-10,General,in,Credit,Bank of Dade,Interest,23.79,2499,https://www.dadecounty-ga.gov/DocumentCenter/View/2499
+2024-10-G07,2024-10,General,out,3726,Chatt. Fire Prot.,Landlord services,465.00,2499,https://www.dadecounty-ga.gov/DocumentCenter/View/2499
+2024-10-G08,2024-10,General,out,3731,Trenton Telephone,Land line,43.24,2499,https://www.dadecounty-ga.gov/DocumentCenter/View/2499
+2024-10-G09,2024-10,General,out,3732,Alex McAlpin,Drone footage,300.00,2499,https://www.dadecounty-ga.gov/DocumentCenter/View/2499
+2024-11-C01,2024-11,Construction,in,Credit,Bank of Dade,Interest,13.37,2498,https://www.dadecounty-ga.gov/DocumentCenter/View/2498
+2024-11-G01,2024-11,General,in,Check,CHI Memorial,Rent,5825.63,2498,https://www.dadecounty-ga.gov/DocumentCenter/View/2498
+2024-11-G02,2024-11,General,in,Credit,Bank of Dade,Interest,24.02,2498,https://www.dadecounty-ga.gov/DocumentCenter/View/2498
+2024-11-G03,2024-11,General,out,3733,Daniel Collier,Survey expense,150.00,2498,https://www.dadecounty-ga.gov/DocumentCenter/View/2498
+2024-11-G04,2024-11,General,out,3734,Bank of Dade,Bank Charge - LOC,399.00,2498,https://www.dadecounty-ga.gov/DocumentCenter/View/2498
+2024-12-C01,2024-12,Construction,in,Check,Dade County,SPLOST funds,110000.00,2547,https://www.dadecounty-ga.gov/DocumentCenter/View/2547
+2024-12-C02,2024-12,Construction,in,Credit,Bank of Dade,Interest,18.34,2547,https://www.dadecounty-ga.gov/DocumentCenter/View/2547
+2024-12-G01,2024-12,General,in,Check,Integer,Rent,1414.40,2547,https://www.dadecounty-ga.gov/DocumentCenter/View/2547
+2024-12-G02,2024-12,General,in,Credit,Bank of Dade,Interest,24.92,2547,https://www.dadecounty-ga.gov/DocumentCenter/View/2547
+2025-01-C01,2025-01,Construction,in,Credit,Bank of Dade,Interest,23.16,2573,https://www.dadecounty-ga.gov/DocumentCenter/View/2573
+2025-01-G01,2025-01,General,in,Check,Integer Check CHI Memorial,"Rent Rent 1,414.40",6000.40,2573,https://www.dadecounty-ga.gov/DocumentCenter/View/2573
+2025-01-G02,2025-01,General,in,Check,Integer,"Rent 5,825.63",7240.03,2573,https://www.dadecounty-ga.gov/DocumentCenter/View/2573
+2025-01-G03,2025-01,General,in,Check,JMS Russel,PILOT 2024,16679.39,2573,https://www.dadecounty-ga.gov/DocumentCenter/View/2573
+2025-01-G04,2025-01,General,in,Credit,Bank of Dade,Interest,26.23,2573,https://www.dadecounty-ga.gov/DocumentCenter/View/2573
+2025-01-G05,2025-01,General,out,3736,Bottom Dollar,Industrial Park,75.20,2573,https://www.dadecounty-ga.gov/DocumentCenter/View/2573
+2025-01-G06,2025-01,General,out,3737,Trenton Telephone,land line,43.24,2573,https://www.dadecounty-ga.gov/DocumentCenter/View/2573
+2025-01-G07,2025-01,General,out,3739,Dade County Comm’n,semi-annual payment,17500.00,2573,https://www.dadecounty-ga.gov/DocumentCenter/View/2573
+2025-01-G08,2025-01,General,out,3740,Cincinnati Ins.,Premium - D&O,2163.00,2573,https://www.dadecounty-ga.gov/DocumentCenter/View/2573
+2025-02-C01,2025-02,Construction,in,Credit,Bank of Dade,Interest,20.92,2673,https://www.dadecounty-ga.gov/DocumentCenter/View/2673
+2025-02-G01,2025-02,General,in,Check,CHI Memorial,Rent,1414.40,2673,https://www.dadecounty-ga.gov/DocumentCenter/View/2673
+2025-02-G02,2025-02,General,in,Check,Integer,Rent,6000.40,2673,https://www.dadecounty-ga.gov/DocumentCenter/View/2673
+2025-02-G03,2025-02,General,in,Check,Integer,PILOT 2024,24925.93,2673,https://www.dadecounty-ga.gov/DocumentCenter/View/2673
+2025-02-G04,2025-02,General,in,Check,Integer,Rent,6000.40,2673,https://www.dadecounty-ga.gov/DocumentCenter/View/2673
+2025-02-G05,2025-02,General,in,Credit,Bank of Dade,Interest,24.03,2673,https://www.dadecounty-ga.gov/DocumentCenter/View/2673
+2025-02-G06,2025-02,General,out,3735,William A. Back,Fees - 6 months,2650.00,2673,https://www.dadecounty-ga.gov/DocumentCenter/View/2673
+2025-02-G07,2025-02,General,out,,William A. Back,Grant - Rural Housing,887.50,2673,https://www.dadecounty-ga.gov/DocumentCenter/View/2673
+2025-02-G08,2025-02,General,out,,William A. Back,Grant - GRAD Certification,200.00,2673,https://www.dadecounty-ga.gov/DocumentCenter/View/2673
+2025-02-G09,2025-02,General,out,3738,Trenton Telephone,land line,21.62,2673,https://www.dadecounty-ga.gov/DocumentCenter/View/2673
+2025-02-G10,2025-02,General,out,3741,Alliance for Dade,membership,100.00,2673,https://www.dadecounty-ga.gov/DocumentCenter/View/2673
+2025-03-C01,2025-03,Construction,in,Credit,Bank of Dade,Interest,23.16,2688,https://www.dadecounty-ga.gov/DocumentCenter/View/2688
+2025-03-G01,2025-03,General,in,Check,Integer,Rent,1414.40,2688,https://www.dadecounty-ga.gov/DocumentCenter/View/2688
+2025-03-G02,2025-03,General,in,Check,CHI Memorial Check Integer,"Rent Rent 1,414.40 Rent, accumulated",5974.31,2688,https://www.dadecounty-ga.gov/DocumentCenter/View/2688
+2025-03-G03,2025-03,General,in,,CHI Memorial Check Integer,"CPI 2,955.39",4369.79,2688,https://www.dadecounty-ga.gov/DocumentCenter/View/2688
+2025-03-G04,2025-03,General,in,Credit,Bank of Dade,Interest,28.57,2688,https://www.dadecounty-ga.gov/DocumentCenter/View/2688
+2025-03-G05,2025-03,General,out,----,Selective Ins.,Insurance premium,4730.00,2688,https://www.dadecounty-ga.gov/DocumentCenter/View/2688
+2025-03-G06,2025-03,General,out,3742,Highway 11 Graphics,Printing - TDBPN billboard,2021.53,2688,https://www.dadecounty-ga.gov/DocumentCenter/View/2688
+2025-04-C01,2025-04,Construction,in,Credit,Bank of Dade,Interest,22.42,2708,https://www.dadecounty-ga.gov/DocumentCenter/View/2708
+2025-04-G01,2025-04,General,in,Credit,Bank of Dade,Interest,28.23,2708,https://www.dadecounty-ga.gov/DocumentCenter/View/2708
+2025-05-C01,2025-05,Construction,in,Credit,Bank of Dade,Interest,23.17,2714,https://www.dadecounty-ga.gov/DocumentCenter/View/2714
+2025-05-G01,2025-05,General,in,Credit,Memorial Health,Rent,5993.88,2714,https://www.dadecounty-ga.gov/DocumentCenter/View/2714
+2025-05-G02,2025-05,General,in,Credit,Greatbatch LTD,Rent,1562.68,2714,https://www.dadecounty-ga.gov/DocumentCenter/View/2714
+2025-05-G03,2025-05,General,in,Credit,Beccasam LLC,Rent (Cellular Tower),5044.85,2714,https://www.dadecounty-ga.gov/DocumentCenter/View/2714
+2025-05-G04,2025-05,General,in,Credit,Memorial Health,Rent,5993.88,2714,https://www.dadecounty-ga.gov/DocumentCenter/View/2714
+2025-05-G05,2025-05,General,in,Credit,Bank of Dade,Interest,30.05,2714,https://www.dadecounty-ga.gov/DocumentCenter/View/2714
+2025-05-G06,2025-05,General,out,Debit,Trenton Telephone,Telephone Expense,86.48,2714,https://www.dadecounty-ga.gov/DocumentCenter/View/2714
+2025-05-G07,2025-05,General,out,Debit,Seth Houts,Reimbursement for TV and Mount,438.68,2714,https://www.dadecounty-ga.gov/DocumentCenter/View/2714
+2025-06-C01,2025-06,Construction,in,,Bank of Dade,Interest,22.42,2750,https://www.dadecounty-ga.gov/DocumentCenter/View/2750
+2025-06-G01,2025-06,General,in,,Greatbatch LTD.,Rent,1562.68,2750,https://www.dadecounty-ga.gov/DocumentCenter/View/2750
+2025-06-G02,2025-06,General,in,,Greatbatch LTD.,Rent,1562.68,2750,https://www.dadecounty-ga.gov/DocumentCenter/View/2750
+2025-06-G03,2025-06,General,in,,Memorial Health,Rent,5993.88,2750,https://www.dadecounty-ga.gov/DocumentCenter/View/2750
+2025-06-G04,2025-06,General,in,,Bank of Dade,Interest,29.77,2750,https://www.dadecounty-ga.gov/DocumentCenter/View/2750
+2025-06-G05,2025-06,General,out,,Chatt. Fire Protection,Annual Maintenance,225.00,2750,https://www.dadecounty-ga.gov/DocumentCenter/View/2750
+2025-06-G06,2025-06,General,out,,Dade Co. Commission,Collins Building Supplies (Sign),397.66,2750,https://www.dadecounty-ga.gov/DocumentCenter/View/2750
+2025-06-G07,2025-06,General,out,,Dade Co. Commission,PO Box Rent,239.00,2750,https://www.dadecounty-ga.gov/DocumentCenter/View/2750
+2025-06-G08,2025-06,General,out,,J. Robin Rogers,Legal & Consulting Services,8112.50,2750,https://www.dadecounty-ga.gov/DocumentCenter/View/2750
+2025-07-C01,2025-07,Construction,in,,Bank of Dade,Interest,23.17,2848,https://www.dadecounty-ga.gov/DocumentCenter/View/2848
+2025-07-G01,2025-07,General,in,,Memorial Health,Rent,5993.88,2848,https://www.dadecounty-ga.gov/DocumentCenter/View/2848
+2025-07-G02,2025-07,General,in,,Bank of Dade,Interest,29.21,2848,https://www.dadecounty-ga.gov/DocumentCenter/View/2848
+2025-07-G03,2025-07,General,out,,Dade Co. Commission,1/2 Year Services,17500.00,2848,https://www.dadecounty-ga.gov/DocumentCenter/View/2848
+2025-07-G04,2025-07,General,out,,Dade Co. Commission,Rent for Office,1000.00,2848,https://www.dadecounty-ga.gov/DocumentCenter/View/2848
+2025-07-G05,2025-07,General,out,,William A. Back,Reporting & Accounting Services,1725.00,2848,https://www.dadecounty-ga.gov/DocumentCenter/View/2848
+2025-08-C01,2025-08,Construction,in,,Bank of Dade,Interest,23.17,2847,https://www.dadecounty-ga.gov/DocumentCenter/View/2847
+2025-08-G01,2025-08,General,in,,Greatbatch LTD.,Rent,1562.68,2847,https://www.dadecounty-ga.gov/DocumentCenter/View/2847
+2025-08-G02,2025-08,General,in,,Vanguard National Trailer,Rent,1000.00,2847,https://www.dadecounty-ga.gov/DocumentCenter/View/2847
+2025-08-G03,2025-08,General,in,,Memorial Health,Rent,5993.88,2847,https://www.dadecounty-ga.gov/DocumentCenter/View/2847
+2025-08-G04,2025-08,General,in,,Bank of Dade,Interest,29.27,2847,https://www.dadecounty-ga.gov/DocumentCenter/View/2847
+2025-08-G05,2025-08,General,out,,Dade County Commission,1/2 Years Services,17500.00,2847,https://www.dadecounty-ga.gov/DocumentCenter/View/2847
+2025-08-G06,2025-08,General,out,,Alliance for Dade,Membership Dues,100.00,2847,https://www.dadecounty-ga.gov/DocumentCenter/View/2847
+2025-08-G07,2025-08,General,out,,Trenton Telephone,Phone Service,21.62,2847,https://www.dadecounty-ga.gov/DocumentCenter/View/2847
+2025-09-C01,2025-09,Construction,in,,Bank of Dade,Interest,22.43,2903,https://www.dadecounty-ga.gov/DocumentCenter/View/2903
+2025-09-G01,2025-09,General,in,,Vanguard National Trailer,Rent,1000.00,2903,https://www.dadecounty-ga.gov/DocumentCenter/View/2903
+2025-09-G02,2025-09,General,in,,Greatbatch LTD.,Rent,1562.68,2903,https://www.dadecounty-ga.gov/DocumentCenter/View/2903
+2025-09-G03,2025-09,General,in,,Bank of Dade,Interest,27.74,2903,https://www.dadecounty-ga.gov/DocumentCenter/View/2903
+2025-09-G04,2025-09,General,out,,Dade County Commission,Reimbursement for JDA Fees,6653.00,2903,https://www.dadecounty-ga.gov/DocumentCenter/View/2903
+2025-09-G05,2025-09,General,out,,Trenton Telephone,Phone Service,75.06,2903,https://www.dadecounty-ga.gov/DocumentCenter/View/2903
+2025-10-C01,2025-10,Construction,in,,Bank of Dade,Interest,23.18,2961,https://www.dadecounty-ga.gov/DocumentCenter/View/2961
+2025-10-G01,2025-10,General,in,,CHI Memorial,Rent,5993.88,2961,https://www.dadecounty-ga.gov/DocumentCenter/View/2961
+2025-10-G02,2025-10,General,in,,Greatbatch LTD.,Rent,1562.68,2961,https://www.dadecounty-ga.gov/DocumentCenter/View/2961
+2025-10-G03,2025-10,General,in,,Greatbatch LTD.,Rent,1562.68,2961,https://www.dadecounty-ga.gov/DocumentCenter/View/2961
+2025-10-G04,2025-10,General,in,,Bank of Dade,Interest,29.01,2961,https://www.dadecounty-ga.gov/DocumentCenter/View/2961
+2025-10-G05,2025-10,General,out,,Bank of Dade,Line of Credit Renewal,399.00,2961,https://www.dadecounty-ga.gov/DocumentCenter/View/2961
+2025-10-G06,2025-10,General,out,,Trenton Telephone,Phone Service,64.86,2961,https://www.dadecounty-ga.gov/DocumentCenter/View/2961
+2025-11-C01,2025-11,Construction,in,,Bank of Dade,Interest,22.43,3057,https://www.dadecounty-ga.gov/DocumentCenter/View/3057
+2025-11-G01,2025-11,General,in,,CHI Memorial (CommonSpirit),Rent,5993.88,3057,https://www.dadecounty-ga.gov/DocumentCenter/View/3057
+2025-11-G02,2025-11,General,in,,CHI Memorial (CommonSpirit),Rent,5993.88,3057,https://www.dadecounty-ga.gov/DocumentCenter/View/3057
+2025-11-G03,2025-11,General,in,,Bank of Dade,Interest,28.82,3057,https://www.dadecounty-ga.gov/DocumentCenter/View/3057
+2025-12-C01,2025-12,Construction,in,,Bank of Dade,Interest,23.18,3056,https://www.dadecounty-ga.gov/DocumentCenter/View/3056
+2025-12-G01,2025-12,General,in,,GREATBATCH LTD,Rent,1562.68,3056,https://www.dadecounty-ga.gov/DocumentCenter/View/3056
+2025-12-G02,2025-12,General,in,,Vanguard National Trailer,Lot Rent,5000.00,3056,https://www.dadecounty-ga.gov/DocumentCenter/View/3056
+2025-12-G03,2025-12,General,in,,CommonSpirit (Memorial Health),Rent,6180.41,3056,https://www.dadecounty-ga.gov/DocumentCenter/View/3056
+2025-12-G04,2025-12,General,in,,RCS Fabrication,PILOT Payment,4437.12,3056,https://www.dadecounty-ga.gov/DocumentCenter/View/3056
+2025-12-G05,2025-12,General,in,,GREATBATCH LTD,PILOT Payment,26429.23,3056,https://www.dadecounty-ga.gov/DocumentCenter/View/3056
+2025-12-G06,2025-12,General,in,,Bank of Dade,Interest,30.62,3056,https://www.dadecounty-ga.gov/DocumentCenter/View/3056
+2025-12-G07,2025-12,General,out,,Dr. James Cantrell,Board Compensation for 2025,700.00,3056,https://www.dadecounty-ga.gov/DocumentCenter/View/3056
+2025-12-G08,2025-12,General,out,,Adam Austin,Board Compensation for 2025,650.00,3056,https://www.dadecounty-ga.gov/DocumentCenter/View/3056
+2025-12-G09,2025-12,General,out,,Leisa Cagle,Board Compensation for 2025,700.00,3056,https://www.dadecounty-ga.gov/DocumentCenter/View/3056
+2025-12-G10,2025-12,General,out,,Seth Houts,Board Compensation for 2025,700.00,3056,https://www.dadecounty-ga.gov/DocumentCenter/View/3056
+2025-12-G11,2025-12,General,out,,Chattanooga Fire Protection,Inv. 100002347,465.00,3056,https://www.dadecounty-ga.gov/DocumentCenter/View/3056
+2026-01-C01,2026-01,Construction,in,,Bank of Dade,Interest,23.18,3112,https://www.dadecounty-ga.gov/DocumentCenter/View/3112
+2026-01-G01,2026-01,General,in,,JMS Russel Metals Corp,PILOT Payment,20265.40,3112,https://www.dadecounty-ga.gov/DocumentCenter/View/3112
+2026-01-G02,2026-01,General,in,,Vanguard National Trailer,Lot Rent,2000.00,3112,https://www.dadecounty-ga.gov/DocumentCenter/View/3112
+2026-01-G03,2026-01,General,in,,Bank of Dade,Interest,33.96,3112,https://www.dadecounty-ga.gov/DocumentCenter/View/3112
+2026-01-G04,2026-01,General,out,,Will Garrett,Board Compensation for 2025,500.00,3112,https://www.dadecounty-ga.gov/DocumentCenter/View/3112
+2026-01-G05,2026-01,General,out,,Cincinnati Insurance Co.,Insurance,2163.00,3112,https://www.dadecounty-ga.gov/DocumentCenter/View/3112
+2026-01-G06,2026-01,General,out,,Dade County Commission,1/2 Year Services,17500.00,3112,https://www.dadecounty-ga.gov/DocumentCenter/View/3112
+2026-01-G07,2026-01,General,out,,Trenton Telephone,Phone Service,21.62,3112,https://www.dadecounty-ga.gov/DocumentCenter/View/3112
+2026-02-C01,2026-02,Construction,in,,Bank of Dade,Interest,20.94,3113,https://www.dadecounty-ga.gov/DocumentCenter/View/3113
+2026-02-G01,2026-02,General,in,,Trenton Pressing,PILOT Payment,40366.78,3113,https://www.dadecounty-ga.gov/DocumentCenter/View/3113
+2026-02-G02,2026-02,General,in,,Greatbatch LTD.,Rent,1562.68,3113,https://www.dadecounty-ga.gov/DocumentCenter/View/3113
+2026-02-G03,2026-02,General,in,,CommonSpirit,Rent,6180.41,3113,https://www.dadecounty-ga.gov/DocumentCenter/View/3113
+2026-02-G04,2026-02,General,in,,CommonSpirit,Rent,6180.41,3113,https://www.dadecounty-ga.gov/DocumentCenter/View/3113
+2026-02-G05,2026-02,General,in,,Bank of Dade,Interest,33.68,3113,https://www.dadecounty-ga.gov/DocumentCenter/View/3113
+2026-02-G06,2026-02,General,out,,George Williams,Board Compensation for 2025,550.00,3113,https://www.dadecounty-ga.gov/DocumentCenter/View/3113
+2026-03-C01,2026-03,Construction,in,,Bank of Dade,Interest,23.19,3166,https://www.dadecounty-ga.gov/DocumentCenter/View/3166
+2026-03-C02,2026-03,Construction,in,Deposit,,To Keep Account In Active Status,0.25,3166,https://www.dadecounty-ga.gov/DocumentCenter/View/3166
+2026-03-G01,2026-03,General,in,,Greatbatch LTD,Rent,1562.68,3166,https://www.dadecounty-ga.gov/DocumentCenter/View/3166
+2026-03-G02,2026-03,General,in,,Green Loggin LLC,Project Hilltop Tree Cutting,1771.64,3166,https://www.dadecounty-ga.gov/DocumentCenter/View/3166
+2026-03-G03,2026-03,General,in,,Vanguard National Trailer,Lot Rent,1000.00,3166,https://www.dadecounty-ga.gov/DocumentCenter/View/3166
+2026-03-G04,2026-03,General,in,,Vanguard National Trailer,Lot Rent,2000.00,3166,https://www.dadecounty-ga.gov/DocumentCenter/View/3166
+2026-03-G05,2026-03,General,in,,Green Loggin LLC,Project Hilltop Tree Cutting,1403.99,3166,https://www.dadecounty-ga.gov/DocumentCenter/View/3166
+2026-03-G06,2026-03,General,in,,Green Loggin LLC,Project Hilltop Tree Cutting,4724.22,3166,https://www.dadecounty-ga.gov/DocumentCenter/View/3166
+2026-03-G07,2026-03,General,in,,CommonSpirit,Rent,6076.13,3166,https://www.dadecounty-ga.gov/DocumentCenter/View/3166
+2026-03-G08,2026-03,General,in,,Bank of Dade,Interest,38.66,3166,https://www.dadecounty-ga.gov/DocumentCenter/View/3166
+2026-03-G09,2026-03,General,out,,Trenton Telephone,Phone Service,21.62,3166,https://www.dadecounty-ga.gov/DocumentCenter/View/3166
+2026-03-G10,2026-03,General,out,,Selective Insurance,Insurance Premium,4976.00,3166,https://www.dadecounty-ga.gov/DocumentCenter/View/3166
+2026-04-C01,2026-04,Construction,in,,Bank of Dade,Interest,10.70,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-C02,2026-04,Construction,in,,Bank of Dade,Line of Credit Draw,250000.00,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-C03,2026-04,Construction,out,,First Choice Title Inc.,Purchase Property,501787.90,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-C04,2026-04,Construction,out,,Dade County Commission,Inv. 00087,891.08,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-G01,2026-04,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,4621.86,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-G02,2026-04,General,in,,Greatbatch LTD,Rent,1562.88,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-G03,2026-04,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,3369.52,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-G04,2026-04,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,4785.63,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-G05,2026-04,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,431.50,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-G06,2026-04,General,in,,CommonSpirit,Rent,6154.34,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-G07,2026-04,General,in,,Greatbatch LTD,Rent,1562.68,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-G08,2026-04,General,in,,Bank of Dade,Interest,38.20,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-G09,2026-04,General,out,,Chattanooga Fire,Yearly Fire Protection,225.00,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-G10,2026-04,General,out,,Dade County Comission,JDA Fees,6653.00,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-G11,2026-04,General,out,,Dade County Comission,Gravel for logging road,8800.00,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-G12,2026-04,General,out,,Dade County Public Library,Career Center Sponsorship,6500.00,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-04-G13,2026-04,General,out,,Selective Insurance,Insurance,30.00,3165,https://www.dadecounty-ga.gov/DocumentCenter/View/3165
+2026-05-C01,2026-05,Construction,in,,Bank of Dade,Interest,1.63,3254,https://www.dadecounty-ga.gov/DocumentCenter/View/3254
+2026-05-C02,2026-05,Construction,out,,Pape-Dawson,Invoice 26042518,7240.00,3254,https://www.dadecounty-ga.gov/DocumentCenter/View/3254
+2026-05-G01,2026-05,General,in,,Vanguard National Trailer,Lot Rent,3000.00,3254,https://www.dadecounty-ga.gov/DocumentCenter/View/3254
+2026-05-G02,2026-05,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,1345.97,3254,https://www.dadecounty-ga.gov/DocumentCenter/View/3254
+2026-05-G03,2026-05,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,5109.16,3254,https://www.dadecounty-ga.gov/DocumentCenter/View/3254
+2026-05-G04,2026-05,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,2021.39,3254,https://www.dadecounty-ga.gov/DocumentCenter/View/3254
+2026-05-G05,2026-05,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,739.45,3254,https://www.dadecounty-ga.gov/DocumentCenter/View/3254
+2026-05-G06,2026-05,General,in,,Greatbatch LTD.,Rent,1562.68,3254,https://www.dadecounty-ga.gov/DocumentCenter/View/3254
+2026-05-G07,2026-05,General,in,,Bank of Dade,Interest,39.85,3254,https://www.dadecounty-ga.gov/DocumentCenter/View/3254
+2026-05-G08,2026-05,General,out,,NWGA JDA,Dues,6653.00,3254,https://www.dadecounty-ga.gov/DocumentCenter/View/3254
+2026-06-C01,2026-06,Construction,in,,Bank of Dade,Interest,1.06,3253,https://www.dadecounty-ga.gov/DocumentCenter/View/3253
+2026-06-C02,2026-06,Construction,out,,Pape-Dawson,Invoice 26042518,7631.90,3253,https://www.dadecounty-ga.gov/DocumentCenter/View/3253
+2026-06-G01,2026-06,General,in,,CommonSpirit,Rent,6154.34,3253,https://www.dadecounty-ga.gov/DocumentCenter/View/3253
+2026-06-G02,2026-06,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,1515.09,3253,https://www.dadecounty-ga.gov/DocumentCenter/View/3253
+2026-06-G03,2026-06,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,3766.02,3253,https://www.dadecounty-ga.gov/DocumentCenter/View/3253
+2026-06-G04,2026-06,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,4176.16,3253,https://www.dadecounty-ga.gov/DocumentCenter/View/3253
+2026-06-G05,2026-06,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,4642.49,3253,https://www.dadecounty-ga.gov/DocumentCenter/View/3253
+2026-06-G06,2026-06,General,in,,CommonSpirit,Rent,6154.34,3253,https://www.dadecounty-ga.gov/DocumentCenter/View/3253
+2026-06-G07,2026-06,General,in,,Bank of Dade,Interest,39.94,3253,https://www.dadecounty-ga.gov/DocumentCenter/View/3253
+2026-06-G08,2026-06,General,out,,J. Robin Rogers,Legal Services,8537.50,3253,https://www.dadecounty-ga.gov/DocumentCenter/View/3253
+2026-07-C01,2026-07,Construction,in,,Bank of Dade,Line of Credit Draw,75000.00,3275,https://www.dadecounty-ga.gov/DocumentCenter/View/3275
+2026-07-C02,2026-07,Construction,in,,Bank of Dade,Interest,1.22,3275,https://www.dadecounty-ga.gov/DocumentCenter/View/3275
+2026-07-C03,2026-07,Construction,out,,Pape-Dawson,Invoice 26052598,2550.00,3275,https://www.dadecounty-ga.gov/DocumentCenter/View/3275
+2026-07-G01,2026-07,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,5548.70,3275,https://www.dadecounty-ga.gov/DocumentCenter/View/3275
+2026-07-G02,2026-07,General,in,,Greatbatch LTD.,Rent,1562.68,3275,https://www.dadecounty-ga.gov/DocumentCenter/View/3275
+2026-07-G03,2026-07,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,2345.82,3275,https://www.dadecounty-ga.gov/DocumentCenter/View/3275
+2026-07-G04,2026-07,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,128.00,3275,https://www.dadecounty-ga.gov/DocumentCenter/View/3275
+2026-07-G05,2026-07,General,in,,CommonSpirit,Rent,6154.34,3275,https://www.dadecounty-ga.gov/DocumentCenter/View/3275
+2026-07-G06,2026-07,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,393.35,3275,https://www.dadecounty-ga.gov/DocumentCenter/View/3275
+2026-07-G07,2026-07,General,in,,Green Logging LLC,Project Hilltop Tree Cutting,5386.90,3275,https://www.dadecounty-ga.gov/DocumentCenter/View/3275
+2026-07-G08,2026-07,General,in,,Bank of Dade,Interest,42.63,3275,https://www.dadecounty-ga.gov/DocumentCenter/View/3275
+2026-07-G09,2026-07,General,out,,Northwest GA JDA,Dues,6653.00,3275,https://www.dadecounty-ga.gov/DocumentCenter/View/3275
+2026-08-C01,2026-08,Construction,in,,Bank of Dade,Interest,4.32,3288,https://www.dadecounty-ga.gov/DocumentCenter/View/3288
+2026-08-C02,2026-08,Construction,out,,Dade County Commission,Invoice for Logging Road,32290.53,3288,https://www.dadecounty-ga.gov/DocumentCenter/View/3288
+2026-08-G01,2026-08,General,in,,Greatbatch LTD,Rent,1562.68,3288,https://www.dadecounty-ga.gov/DocumentCenter/View/3288
+2026-08-G02,2026-08,General,in,,Green Logging,Project Hilltop Tree Cutting,6601.49,3288,https://www.dadecounty-ga.gov/DocumentCenter/View/3288
+2026-08-G03,2026-08,General,in,,Green Logging,Project Hilltop Tree Cutting,8914.82,3288,https://www.dadecounty-ga.gov/DocumentCenter/View/3288
+2026-08-G04,2026-08,General,in,,Bank of Dade,Interest,42.09,3288,https://www.dadecounty-ga.gov/DocumentCenter/View/3288
+2026-08-G05,2026-08,General,out,,Dade County Commission,1/2 Year Services,17500.00,3288,https://www.dadecounty-ga.gov/DocumentCenter/View/3288

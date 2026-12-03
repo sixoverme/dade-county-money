@@ -1,0 +1,44 @@
+                                                     General
+                                           Bank of Dade General Account
+                                                   March 2026
+Beginning balance                                                                            ($   451,349.58)
+             Greatbatch LTD                Rent                               ($   1,562.68)
+             Green Loggin LLC              Project Hilltop Tree Cutting       ($   1,771.64)
+             Vanguard National Trailer     Lot Rent                           ($   1,000.00)
+             Vanguard National Trailer     Lot Rent                           ($   2,000.00)
+  Credits                                                                                    ($     18,577.32)
+             Green Loggin LLC              Project Hilltop Tree Cutting       ($   1,403.99)
+             Green Loggin LLC              Project Hilltop Tree Cutting       ($   4,724.22)
+             CommonSpirit                  Rent                               ($   6,076.13)
+             Bank of Dade                  Interest                           ($      38.66)
+             Trenton Telephone             Phone Service                      ($      21.62)
+             Selective Insurance           Insurance Premium                  ($   4,976.00)
+  Debits                                                                                     ($      4,997.62)
+
+
+Closing Balance                                                                              ($    464,929.28)
+
+                                                   Construction
+                                         Bank of Dade Construction Account
+                                                   March 2026
+Beginning balance                                                                           ($    273,018.95)
+              Bank of Dade                 Interest                           ($     23.19)
+Credits                                                                                     ($          23.44)
+              Deposit                      To Keep Account In Active Status   ($      0.25)
+
+Debits                                                                                       ($           - )
+
+Closing Balance                                                                              ($    273,042.39)
+
+                                                    Grant
+                                          Bank of Dade Grant Account
+                                                  March 2026
+Beginning balance                                                                            ($          -   )
+
+Credits                                                                                      ($           - )
+
+
+Debits                                                                                       ($           - )
+
+Closing Balance                                                                              ($          -   )
+

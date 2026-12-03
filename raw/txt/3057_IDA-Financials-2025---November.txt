@@ -1,0 +1,41 @@
+                                                       General
+                                             Bank of Dade General Account
+                                                   November 2025
+Beginning balance                                                                               ($   343,019.24)
+             CHI Memorial (CommonSpirit)     Rent                              ($   5,993.88)
+             CHI Memorial (CommonSpirit)     Rent                              ($   5,993.88)
+             Bank of Dade                    Interest                          ($      28.82)
+  Credits                                                                                       ($     12,016.58)
+
+
+
+
+   Debits                                                                                       ($           - )
+
+
+Closing Balance                                                                                 ($    355,035.82)
+
+                                                     Construction
+                                           Bank of Dade Construction Account
+                                                    November 2025
+Beginning balance                                                                               ($   272,929.22)
+              Bank of Dade                   Interest                          ($     22.43)
+Credits                                                                                         ($         22.43)
+
+
+Debits                                                                                          ($           - )
+
+Closing Balance                                                                                 ($    272,951.65)
+
+                                                      Grant
+                                            Bank of Dade Grant Account
+                                                  November 2025
+Beginning balance                                                                               ($          -   )
+
+Credits                                                                                         ($           - )
+
+
+Debits                                                                                          ($           - )
+
+Closing Balance                                                                                 ($          -   )
+

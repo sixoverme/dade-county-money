@@ -1,0 +1,10 @@
+month,account,direction,amount,payee,memo,note,sources
+2024-06,General,out,8117.50,(not printed),Professional fees,The sheet names no payee for check 3725.,
+2025-01,General,in,6000.40,Integer,Rent,,
+2025-01,General,in,7240.03,CHI Memorial and Integer,Rent,"Two checks deposited together, printed as CHI Memorial $1,414.40 and Integer $5,825.63. Other months show CHI Memorial paying $5,825.63 and Integer $1,414.40.",
+2025-03,General,in,5974.31,CHI Memorial,Rent,,
+2025-03,General,in,4369.79,Integer,"Rent, accumulated","Printed as $1,414.40 rent and $2,955.39 CPI adjustment.",
+2026-03,Construction,in,0.25,(not printed),To keep the account active,,
+2026-04,Construction,out,501787.90,First Choice Title Inc.,Purchase Property,"65 acres north of the industrial park, closed April 14, 2026. On April 10 the board voted to draw on the line of credit for the part SPLOST money didn't cover, with Mrs. Cagle and Mr. Houts abstaining.","IDA minutes, April 10, 2026|https://www.dadecounty-ga.gov/DocumentCenter/View/3149;IDA minutes, April 20, 2026|https://www.dadecounty-ga.gov/DocumentCenter/View/3164"
+2026-04,Construction,in,250000.00,Bank of Dade,Line of Credit Draw,"Approved April 10, 2026 to finish the 65-acre purchase. The minutes say it will be paid back with SPLOST money. Mrs. Cagle and Mr. Houts abstained.","IDA minutes, April 10, 2026|https://www.dadecounty-ga.gov/DocumentCenter/View/3149"
+2026-07,Construction,in,75000.00,Bank of Dade,Line of Credit Draw,"On June 15, 2026 the board voted to raise the Bank of Dade credit limit and open a second line at CB&S. Mrs. Cagle and Mr. Houts abstained due to their relationship with Bank of Dade.","IDA minutes, June 15, 2026|https://www.dadecounty-ga.gov/DocumentCenter/View/3251"

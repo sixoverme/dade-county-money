@@ -1,0 +1,44 @@
+                                             General
+                                   Bank of Dade General Account
+                                            July 2026
+Beginning balance                                                                    ($   490,324.27)
+             Green Logging LLC     Project Hilltop Tree Cutting      ($    5,548.70)
+             Greatbatch LTD.       Rent                              ($    1,562.68)
+             Green Logging LLC     Project Hilltop Tree Cutting      ($    2,345.82)
+             Green Logging LLC     Project Hilltop Tree Cutting      ($      128.00)
+  Credits                                                                            ($     21,562.42)
+             CommonSpirit          Rent                              ($    6,154.34)
+             Green Logging LLC     Project Hilltop Tree Cutting      ($      393.35)
+             Green Logging LLC     Project Hilltop Tree Cutting      ($    5,386.90)
+             Bank of Dade          Interest                          ($       42.63)
+             Northwest GA JDA      Dues                              ($    6,653.00)
+
+   Debits                                                                            ($      6,653.00)
+
+
+Closing Balance                                                                      ($    505,233.69)
+
+                                           Construction
+                                 Bank of Dade Construction Account
+                                            July 2026
+Beginning balance                                                                    ($     5,504.90)
+              Bank of Dade         Line of Credit Draw               ($   75,000.00)
+Credits                                                                              ($     75,001.22)
+              Bank of Dade         Interest                          ($        1.22)
+              Pape-Dawson          Invoice 26052598                  ($    2,550.00)
+Debits                                                                               ($      2,550.00)
+
+Closing Balance                                                                      ($     77,956.12)
+
+                                             Grant
+                                  Bank of Dade Grant Account
+                                           July 2026
+Beginning balance                                                                    ($          -   )
+
+Credits                                                                              ($           - )
+
+
+Debits                                                                               ($           - )
+
+Closing Balance                                                                      ($          -   )
+

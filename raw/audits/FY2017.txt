@@ -1,0 +1,2904 @@
+DADE COUNTY, GEORGIA
+
+  FINANCIAL STATEMENTS
+
+FOR THE FISCAL YEAR ENDED
+       JUNE 30, 2017
+                           DADE COUNTY, GEORGIA
+
+                                  TABLE OF CONTENTS
+
+                                     JUNE 30, 2017
+
+
+                                                                           PAGE
+INTRODUCTORY SECTION
+     COUNTY OFFICIALS                                                         1
+
+FINANCIAL SECTION
+
+   INDEPENDENT AUDITOR’S REPORT                                              2-4
+
+   MANAGEMENT’S DISCUSSION AND ANALYSIS (UNAUDITED)                         5-12
+
+   BASIC FINANCIAL STATEMENTS
+    GOVERNMENT-WIDE FINANCIAL STATEMENTS –
+
+        STATEMENT OF NET POSITION                                            13
+
+        STATEMENT OF ACTIVITIES                                            14-15
+
+     FUND FINANCIAL STATEMENTS –
+
+        BALANCE SHEET – GOVERNMENTAL FUNDS                                 16-17
+
+        RECONCILIATION OF THE BALANCE SHEET OF GOVERNMENTAL
+         FUNDS TO THE STATEMENT OF NET POSITION                              18
+
+        STATEMENT OF REVENUES, EXPENDITURES AND CHANGES IN
+          FUND BALANCES – GOVERNMENTAL FUNDS                               19-20
+
+        RECONCILIATION OF THE STATEMENT OF REVENUES, EXPENDITURES AND
+         CHANGES IN FUND BALANCES OF GOVERNMENTAL FUNDS TO THE
+         STATEMENT OF ACTIVITIES                                             21
+
+        STATEMENT OF REVENUES, EXPENDITURES AND CHANGES IN FUND
+          BALANCE – BUDGET AND ACTUAL – GAAP BASIS – GENERAL FUND          22-24
+
+        STATEMENT OF REVENUES, EXPENDITURES AND CHANGES IN FUND
+          BALANCE – BUDGET AND ACTUAL – GAAP BASIS – E-911 FUND              25
+
+        STATEMENT OF REVENUES, EXPENDITURES AND CHANGES IN FUND
+          BALANCE – BUDGET AND ACTUAL – GAAP BASIS – LAW LIBRARY FUND        26
+
+        STATEMENT OF FIDUCIARY NET POSITION – FIDUCIARY FUNDS                27
+
+        STATEMENT OF CHANGES IN FIDUCIARY NET POSITION – FIDUCIARY FUNDS     28
+
+     NOTES TO FINANCIAL STATEMENTS                                         29-48
+
+(Continued)
+                            DADE COUNTY, GEORGIA
+
+                                TABLE OF CONTENTS
+
+                                       JUNE 30, 2017
+
+
+SUPPLEMENTARY INFORMATION
+
+     SCHEDULE OF PROPERTY TAX RATES – EACH OF THE LAST FIVE YEARS (UNAUDITED)     49
+
+     SCHEDULE OF CAPITAL PROJECTS CONSTRUCTED WITH SPECIAL PURPOSE
+       LOCAL OPTION SALES TAX                                                   50-51
+
+SINGLE AUDIT AND COMPLIANCE SECTION
+
+     INDEPENDENT AUDITOR’S REPORT ON STATE OF GEORGIA GRANT
+       CERTIFICATION FORMS                                                        52
+
+     GRANT CERTIFICATION FORM                                                   53-54
+
+     SCHEDULE OF EXPENDITURES OF FEDERAL AWARDS                                   55
+
+     NOTES TO THE SCHEDULE OF EXPENDITURES OF FEDERAL AWARDS                      56
+
+     INDEPENDENT AUDITOR’S REPORT ON INTERNAL CONTROL OVER FINANCIAL
+       REPORTING AND ON COMPLIANCE AND OTHER MATTERS BASED ON AN AUDIT OF
+       FINANCIAL STATEMENTS PERFORMED IN ACCORDANCE WITH
+       GOVERNMENT AUDITING STANDARDS                                            57-58
+
+     INDEPENDENT AUIDITOR’S REPORT ON COMPLIANCE FOR EACH MAJOR FEDERAL
+       PROGRAM AND REPORT ON INTERNAL CONTROL OVER COMPLIANCE IN
+       ACCORDANCE WITH THE UNIFORM GUIDANCE                                     59-60
+
+     SCHEDULE OF FINDINGS AND QUESTIONED COSTS                                  61-62
+
+     SCHEDULE OF PRIOR YEAR FINDINGS                                              63
+                  DADE COUNTY, GEORGIA
+
+                     COUNTY OFFICIALS
+
+                       JUNE 30, 2017
+
+
+Ted Rumley                              Chairperson / County Executive
+
+Scottie Pittman                                         Commissioner
+
+Robert Goff                                             Commissioner
+
+Mitchell Smith                                          Commissioner
+
+Allan Bradford                                          Commissioner
+
+Don Townsend                                             County Clerk
+
+Robin Rogers                                          County Attorney
+
+
+
+
+                                                                    1
+                                 INDEPENDENT AUDITOR’S REPORT
+
+
+
+To the Board of Commissioners
+Dade County, Georgia
+Trenton, Georgia
+
+Report on the Financial Statements
+
+We have audited the accompanying financial statements of the governmental activities, the discretely-presented
+component units, each major fund, and the aggregate remaining fund information of Dade County, Georgia, as
+of and for the year ended June 30, 2017, and the related notes to the financial statements, which collectively
+comprise the County’s basic financial statements as listed in the table of contents.
+
+Management’s Responsibility for the Financial Statements
+
+Dade County, Georgia’s management is responsible for the preparation and fair presentation of these financial
+statements in accordance with accounting principles generally accepted in the United States of America; this
+includes the design, implementation, and maintenance of internal control relevant to the preparation and fair
+presentation of financial statements that are free from material misstatement, whether due to fraud or error.
+
+Auditor’s Responsibility
+
+Our responsibility is to express opinions on these financial statements based on our audit. We conducted our
+audit in accordance with auditing standards generally accepted in the United States of America and the
+standards applicable to financial audits contained in Government Auditing Standards, issued by the
+Comptroller General of the United States. Those standards require that we plan and perform the audit to obtain
+reasonable assurance about whether the financial statements are free from material misstatement. We did not
+audit the financial statements of the Dade County Health Department (a discretely-presented component unit),
+whose statements reflect total assets of $347,198 and total net position of $(2,200) as of June 30, 2017, and
+total revenues of $513,375 for the year then ended. Those financial statements were audited by other auditors
+whose report has been furnished to us and our opinion, insofar as it relates to the amounts included for the
+Dade County Health Department, is based solely on the report of the other auditors.
+
+An audit involves performing procedures to obtain audit evidence about the amounts and disclosures in the
+financial statements. The procedures selected depend on the auditor’s judgment, including the assessment of
+the risks of material misstatement of the financial statements, whether due to fraud or error. In making those
+risk assessments, the auditor considers internal control relevant to the entity’s preparation and fair presentation
+of the financial statements in order to design audit procedures that are appropriate in the circumstances, but not
+for the purposes of expressing an opinion on the effectiveness of the entity’s internal control. Accordingly, we
+express no such opinion. An audit also includes evaluating the appropriateness of accounting policies used and
+the reasonableness of significant accounting estimates made by management, as well as evaluating the overall
+presentation of the financial statements.
+                    1200 Market Street, Chattanooga, TN 37402 | T 423.756.7771 | F 423.265.8125
+
+                           AN INDEPENDENT MEMBER OF THE BDO ALLIANCE USA
+                                                                                                                 2
+We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our
+audit opinions.
+
+Opinions
+
+In our opinion, based on our audit and the report of the other auditor, the financial statements referred to above
+present fairly, in all material respects, the respective financial position of the governmental activities, the
+discretely-presented component units, each major fund, and the aggregate remaining fund information of Dade
+County, Georgia, as of June 30, 2017, and the respective changes in financial position thereof and the
+respective budgetary comparisons for the general fund, the E-911 special revenue fund, and the law library
+special revenue fund for the year then ended in conformity with accounting principles generally accepted in the
+United States of America.
+
+Other Matters
+
+Required Supplementary Information
+
+Accounting principles generally accepted in the United States of America require that the management’s
+discussion and analysis on pages 5-12 be presented to supplement the basic financial statements. Such
+information, although not a part of the basic financial statements, is required by the Governmental Accounting
+Standards Board who considers it to be an essential part of financial reporting for placing the basic financial
+statements in appropriate operational, economic, or historical context. We have applied certain limited
+procedures to the required supplementary information in accordance with auditing standards generally accepted
+in the United States of America, which consisted of inquires of management about the methods of preparing
+the information and comparing the information for consistency with management’s responses to our inquires,
+the basic financial statements, and other knowledge we obtained during our audit of the basic financial
+statements. We do not express an opinion or provide any assurance on the information because the limited
+procedures do not provide us with sufficient evidence to express an opinion or provide any assurance.
+
+Other Information
+
+Our audit was conducted for the purpose of forming opinions on the financial statements that collectively
+comprise Dade County, Georgia’s basic financial statements. The introductory section, schedule of property tax
+rates, schedule of capital projects constructed with special purpose local option sales tax, and schedule of
+expenditures of federal awards, as required by the audit requirements of Title 2 U.S. Code of Federal
+Regulations (CFR) Part 200, Uniform Administrative Requirements, Cost Principles, and Audit Requirements
+of Federal Awards (Uniform Guidance) are presented for purposes of additional analysis and are not a required
+part of the basic financial statements.
+
+The schedule of capital projects constructed with special purpose local option sales tax and schedule of
+expenditures of federal awards are the responsibility of management and were derived from and relates directly
+to the underlying accounting and other records used to prepare the basic financial statements. Such information
+has been subjected to the auditing procedures applied in the audit of the basic financial statements and certain
+additional procedures, including comparing and reconciling such information directly to the underlying
+accounting and other records used to prepare the basic financial statements or to the basic financial statements
+themselves, and other additional procedures in accordance with auditing standards generally accepted in the
+United States of America by us. In our opinion, based on our audit, the procedures performed as described
+above, the schedule of capital projects constructed with special purpose local option sales tax and schedule of
+expenditures of federal awards are fairly stated, in all material respects, in relation to the basic financial
+statements as a whole.
+
+
+                                                                                                                3
+The introductory section and schedule of property tax rates have not been subjected to the audit procedures
+applied in the audit of basic financial statements, and accordingly, we do not express an opinion or provide any
+assurance on them.
+
+Other Reporting Required by Government Auditing Standards
+
+In accordance with Government Auditing Standards, we have also issued our report dated December 15, 2017
+on our consideration of Dade County, Georgia’s internal control over financial reporting and on our tests of its
+compliance with certain provisions of laws, regulations, contracts and grant agreements and other matters. The
+purpose of that report is to describe the scope of our testing of internal control over financial reporting and
+compliance and the results of that testing, and not to provide an opinion on internal control over financial
+reporting or on compliance. That report is an integral part of an audit performed in accordance with
+Government Auditing Standards in considering Dade County, Georgia’s internal control over financial
+reporting and compliance.
+
+Chattanooga, Tennessee
+December 15, 2017
+
+
+
+
+                                                                                                              4
+                                   DADE COUNTY, GEORGIA
+
+               MANAGEMENT’S DISCUSSION AND ANALYSIS (UNAUDITED)
+
+                                     YEAR ENDED JUNE 30, 2017
+
+
+This section of Dade County’s annual financial report presents a narrative overview and analysis of the
+County’s financial performance for the year ended June 30, 2017. Please read it in conjunction with the
+County’s financial statements which follow. This discussion and analysis is intended to serve as an
+introduction to the County’s financial statements. The basic financial statements consist of three parts: (1)
+government-wide financial statements, (2) fund financial statements, and (3) notes to the financial statements.
+This report also contains other supplementary information in addition to the basic financial statements
+themselves.
+
+Government-wide financial statements. The government-wide financial statements are designed to provide
+readers with both long-term and short-term information about the County’s overall financial status in a manner
+similar to private-sector businesses. There are two government-wide financial statements.
+
+        Statement of net position – presents information about the County’s assets and liabilities, with the
+        difference between the two reported as net position. Over time, increases and decreases in net position
+        may serve as a useful indicator of whether the financial position of the County is improving or
+        deteriorating.
+
+        Statement of activities – presents information showing how the County’s net position changed during
+        the most recent fiscal year. All current revenues and expenses are taken into account regardless of the
+        timing of the related cash flows. Thus revenues and expenses are reported in this statement for some
+        items that will result in cash flows in future fiscal years.
+
+The government-wide financial statements include not only the County itself (known as the primary
+government) but also two legally separate entities (known as component units). The Dade County Health
+Department and the Dade County Industrial Development Authority, although legally separate, are important
+because the County is financially accountable for them. The Dade County Health Department and the Dade
+County Industrial Development Authority are included as discretely-presented component units.
+
+Fund financial statements. The fund financial statements provide more detailed information about the most
+significant funds – not necessarily the County as a whole. Some funds are required by State or Federal law or
+by bond covenants; other funds are established by the County Commission to help it control and manage
+money for designated or restricted purposes, or to show that it is meeting legal responsibilities for how certain
+taxes, grants and other monies are used. All funds of the County can be divided into two fund types: (1)
+governmental funds and (2) fiduciary funds.
+
+(Continued)
+
+
+
+
+                                                                                                               5
+                                   DADE COUNTY, GEORGIA
+
+               MANAGEMENT’S DISCUSSION AND ANALYSIS (UNAUDITED)
+
+                                      YEAR ENDED JUNE 30, 2017
+
+
+        Governmental funds. The County’s basic services are included in governmental funds. The focus of
+        these funds is on (1) how cash and other financial assets that can be readily converted to cash were
+        received and used and (2) what remains at the end of the fiscal year for future spending. This detailed
+        short-term view helps in determining whether there are more or fewer financial resources that can be
+        spent in the near future to finance the County’s programs. Because this information does not include
+        the additional long-term focus of the government-wide financial statements, we provide additional
+        information after the governmental fund statement that explains the difference between the long-term
+        view and the short-term view.
+
+        Dade County, Georgia, maintains four governmental funds. Information is presented separately in the
+        governmental fund balance sheet and in the governmental fund statement of revenues, expenditures
+        and changes in fund balance for the general fund, capital projects fund, the E-911 special revenue
+        fund, and the law library special revenue fund, all of which are considered to be major funds. The
+        County adopts an annual budget for the general fund, E-911 special revenue fund and the law library
+        special revenue fund. A project length budget is adopted for the capital projects fund. A budgetary
+        comparison statement has been provided for each fund to demonstrate compliance with these budgets.
+
+        Fiduciary funds. The County collects and holds funds for the benefit of other governmental units or
+        private individuals. Funds collected and held by the County for other governments are maintained in
+        agency funds. Funds that are held for the benefit of private individuals are private-purpose trust funds.
+        As these funds are not for the benefit or use of the County, they are excluded from the total
+        government summary.
+
+Notes to financial statements. The financial statements also include notes that explain some of the
+information in the financial statements and provide more detailed data. The additional information contained in
+these notes is essential to a full understanding of the information provided in the government-wide and fund
+financial statements.
+
+Other information. In addition to the basic financial statements discussed above, this report also presents
+supplementary information about the enacted tax rates and capital expenditures of special purpose local option
+sales tax resources for the past several years.
+
+FINANCIAL ANALYSIS OF THE COUNTY AS A WHOLE
+
+Net position. Net position may serve over time as a useful indicator of the government’s financial position. In
+the case of Dade County, assets exceed liabilities by $13,838,440 at the close of the most recent fiscal period.
+Over one-half of the County’s assets are related to its investment in capital assets such as buildings and
+equipment. Because capital assets are used to provide services to citizens, the assets are not available for future
+spending. The remaining balance is available to meet the County’s ongoing obligations. A condensed summary
+of the net position of the County is provided below.
+
+(Continued)
+
+
+
+
+                                                                                                                 6
+                                    DADE COUNTY, GEORGIA
+
+                 MANAGEMENT’S DISCUSSION AND ANALYSIS (UNAUDITED)
+
+                                       YEAR ENDED JUNE 30, 2017
+
+
+                                                                        Governmental
+                                                                          Activities
+                                                             June 30,                  June 30,
+                                                              2017                      2016
+
+Current and other assets                                 $    4,973,019           $    4,925,629
+Capital assets                                               12,166,365               11,993,154
+
+  Total assets                                           $ 17,139,384             $ 16,918,783
+
+Liabilities
+ Other                                                   $    1,504,026           $    1,477,030
+ Long-term                                                    1,796,918                2,156,145
+
+  Total liabilities                                           3,300,944                3,633,175
+
+Net position
+ Net investment in capital assets                            10,018,220                9,330,320
+ Restricted                                                   1,120,732                  943,837
+ Unrestricted                                                 2,699,488                3,011,451
+
+  Total net position                                         13,838,440               13,285,608
+
+  Total liabilities and net position                     $ 17,139,384             $ 16,918,783
+
+Changes in net position. For the year ending June 30, 2017, net position of the County increased 4.2% or
+$552,832.
+
+At the end of the current period, Dade County, Georgia, is able to report a positive balance in net position.
+
+
+
+
+                                                                                                            7
+                                DADE COUNTY, GEORGIA
+
+              MANAGEMENT’S DISCUSSION AND ANALYSIS (UNAUDITED)
+
+                                   YEAR ENDED JUNE 30, 2017
+
+
+The graphs below summarize the sources of the County’s revenues of $12,276,061 and total program expenses
+of $11,723,229.
+
+                                      Total Revenues by Source
+
+
+
+
+                                     Total Expenses by Function
+
+
+
+
+                                                                                                       8
+                                  DADE COUNTY, GEORGIA
+
+              MANAGEMENT’S DISCUSSION AND ANALYSIS (UNAUDITED)
+
+                                       YEAR ENDED JUNE 30, 2017
+
+
+A complete picture of the changes in net position of the County is provided in the summary below.
+
+                                                                 Governmental
+                                                                    Activities
+                                                       Year Ended               Year Ended
+                                                      June 30, 2017            June 30, 2016
+REVENUES
+ Program revenues
+  Charges for services                                 $      601,395           $      546,188
+  Operating grants                                          1,591,723                  616,001
+  Capital grants                                              326,781                  251,198
+  Fines and fees                                              723,011                  700,569
+ General revenues
+  Property and ad valorem taxes                             3,760,797                3,944,119
+  County sales tax                                          3,862,303                4,062,048
+  Wholesale beer tax                                          136,662                  137,837
+  Other business taxes                                        912,893                  847,935
+  Miscellaneous                                               358,016                  172,256
+  Investment income                                             2,480                    2,184
+
+   Total revenue                                           12,276,061               11,280,335
+
+EXPENSES
+ General government                                         3,308,368                3,375,728
+ Public safety                                              5,736,005                5,636,294
+ Highways and roads                                           899,929                1,072,599
+ Sanitation                                                   395,170                  382,660
+ Health                                                       182,667                  175,476
+ Welfare                                                      387,171                  780,295
+ Housing and development                                      236,229                  312,748
+ Culture and recreation                                       521,077                  474,476
+ Interest on long-term debt                                    56,613                   91,539
+
+   Total expenses                                          11,723,229               12,301,815
+
+SPECIAL ITEM
+ Reclassification of fund type                                      -               (3,448,562)
+
+ (Increase)/Decrease in net position                          552,832               (4,470,042)
+ Net position – beginning of period                        13,285,608               17,755,650
+
+ Net position – end of period                          $ 13,838,440             $13,285,608
+
+
+
+
+                                                                                                    9
+                                  DADE COUNTY, GEORGIA
+
+              MANAGEMENT’S DISCUSSION AND ANALYSIS (UNAUDITED)
+
+                                    YEAR ENDED JUNE 30, 2017
+
+
+FINANCIAL ANALYSIS OF THE COUNTY’S FUNDS
+
+Dade County, Georgia, uses fund accounting to help it control and manage money for particular purposes or to
+demonstrate compliance with legal requirements. More detailed analysis is provided below for the County’s
+funds.
+
+Governmental Funds. Governmental funds focus on providing information on the near-term flow of
+resources. As the County completed the year, its governmental funds reported a fund balance of $2,644,698.
+The County has a positive 54.0% unassigned fund balance of $1,427,243. Information about the County’s
+governmental funds is presented below.
+
+        General fund. This fund is the chief operating fund of the County and $1,656,210 is the current fund
+        balance held in the general fund. The decrease in general fund balance of $13,837 was a 0.8%
+        decrease from the beginning of the fiscal period.
+
+        E-911 special revenue fund. This fund separately accounts for all the revenues and costs incurred by
+        the County’s Emergency Communications District (E-911). The current fund balance of $0 is the same
+        as in the prior year.
+
+        Law library special revenue fund. This fund separately accounts for all the revenues and costs
+        incurred by the County’s law library operation. The increase in fund balance of $1,013 was a 17.6%
+        increase from the beginning of the fiscal period.
+
+        Capital projects fund. This fund separately accounts for all of the revenues and costs incurred by the
+        County construction or purchase of assets with the Special Purpose Local Option Sales Tax (SPLOST)
+        funds. The current fund balance of $981,735 is an increase from the beginning of the period of
+        $204,318 or 26.3%. This decrease is the result of revenues not exceeding planned expenditures of
+        funds for the purchase or construction of capital assets as contemplated by the SPLOST referendum.
+
+Differences between the original budget and the final amended General Fund budget were within the normal
+course of County business and relate to changes in operations. The final budget reflected an increase from the
+original budget in revenues and appropriations of $1,039,596 and $1,240,050, respectively.
+
+
+
+
+                                                                                                           10
+                                   DADE COUNTY, GEORGIA
+
+               MANAGEMENT’S DISCUSSION AND ANALYSIS (UNAUDITED)
+
+                                     YEAR ENDED JUNE 30, 2017
+
+
+CAPITAL ASSET AND DEBT ADMINISTRATION
+
+At the end of the fiscal year, the County had $12,166,365, net of accumulated depreciation, invested in capital
+assets. This investment includes land, buildings and improvements, vehicles, equipment and infrastructure
+(construction in process) as listed in the table below.
+
+                                          Beginning                     Retirements/          Ending
+                                           Balance          Additions    Disposals            Balance
+
+Land                                  $      805,166    $      50,000    $         -     $      855,166
+Buildings and improvements                12,367,697           77,505              -         12,445,202
+Parks and playgrounds                        922,231           48,414          9,235            961,410
+Machinery and equipment                   10,719,213        1,794,425        315,765         12,197,873
+Infrastructure                             6,101,328          201,343              -          6,302,671
+Construction in process                      200,720           56,909              -            257,629
+                                          31,116,355        2,228,596        325,000         33,019,951
+Less accumulated depreciation             19,123,201        2,055,385        325,000         20,853,586
+  Total capital assets, net of
+   accumulated depreciation           $11,993,154       $     173,211    $           -   $12,166,365
+
+Major additions for the year consisted of land and road construction. These major additions occurred in various
+departments for a total of $2,228,596.
+
+As allowed by Governmental Accounting Standards Board (GASB) Statement No. 34, the County has elected
+not to record on the books the estimated cost of infrastructure already in place at the time of implementation,
+thus the total for capital assets does not include existing roads, bridges, sewers or water lines currently in
+existence.
+
+As of June 30, 2017, Dade County, Georgia, had total bonded debt outstanding of $1,600,000. All of this
+represents bonds secured by SPLOST revenues issued by the County to fund construction and industrial
+development.
+
+Additional information on Dade County’s capital assets and long-term debt can be found in the notes to the
+financial statements.
+
+ECONOMIC FACTORS AND NEXT YEAR’S BUDGETS AND RATES
+
+Dade County, Georgia, is situated in the northwest corner of the state and is approximately 20 miles across the
+state line from Chattanooga, Tennessee, a large urban center. Dade County is a largely rural area of North
+Georgia devoted to agricultural and recreation activities. Economic activity in the region is slower than that
+found in much of the State of Georgia, with growth coming in small increments. The area has an unemployment
+rate that reflects the state average rate, and no significant changes are expected in the coming year. Sales tax
+revenues have begun to trend upwards, which indicates economic growth. Property tax rates have remained
+constant for several years with any growth in revenue generated primarily in sales tax collections and the
+modest economic growth in the community.
+
+
+                                                                                                             11
+                                 DADE COUNTY, GEORGIA
+
+              MANAGEMENT’S DISCUSSION AND ANALYSIS (UNAUDITED)
+
+                                    YEAR ENDED JUNE 30, 2017
+
+
+CONTACTING THE COUNTY’S FINANCIAL MANAGEMENT
+
+The financial report is designed to provide our citizens, taxpayers, customers and creditors with a general
+overview of the County’s finances and to show the County’s accountability for the money it receives. If you
+have questions about this report or need additional financial information, contact:
+
+                                 Ted Rumley, County Executive
+                                 Dade County Commission
+                                 P.O. Box 613
+                                 Trenton, Georgia 30752
+                                 706-657-4625
+
+Separately issued financial statements may be obtained for the Dade County Health Department which is
+presented as a discretely-presented component unit of Dade County at the following address:
+
+                                 Dade County Health Department
+                                 71 Case Avenue
+                                 Trenton, Georgia 30752
+
+Financial information may be obtained for the Dade County Industrial Development Authority which is
+presented as a discretely-presented component unit of Dade County at the following address:
+
+                                 Dade County Industrial Development Authority
+                                 c/o Executive Director
+                                 71 Case Avenue
+                                 P.O. Box 613
+                                 Trenton, Georgia 30752
+
+
+
+
+                                                                                                        12
+                                    DADE COUNTY, GEORGIA
+
+                                    STATEMENT OF NET POSITION
+
+                                                 JUNE 30, 2017
+
+
+
+                                                                                     Component Units
+                                                                 Governmental      Health
+                                                                   Activities    Department      IDA
+
+ASSETS
+ Cash                                                            $ 2,520,092     $   300,839      429,620
+ Property taxes receivable, net                                       89,592               -            -
+ Accounts receivables, net                                           123,383             100            -
+ Sales tax receivable                                                626,243               -            -
+ Due from other governments                                        1,516,986          37,264            -
+ Inventories                                                          21,880           5,237            -
+ Prepaids                                                             74,843               -            -
+ Capital assets -
+   Land and other nondepreciable capital assets                     1,112,795              -    6,035,469
+   Capital assets, net of accumulated depreciation                 11,053,570          3,758      339,439
+
+    Total assets                                                   17,139,384        347,198    6,804,528
+
+DEFERED OUTFLOWS OF RESOURCES                                                -        99,387            -
+
+LIABILITIES
+ Accounts payable                                                      312,323           115            -
+ Accrued liabilities                                                   247,971             -            -
+ Unearned grant revenue                                                250,000             -            -
+ Due to other governments                                                    -        14,272            -
+ Compensated absences                                                  342,505        18,390            -
+ Net pension liability                                                       -       404,971            -
+ Long-term liabilities, due within one year                            351,227             -      461,745
+ Long-term liabilities, due in more than one year                    1,796,918             -    2,040,000
+
+      Total liabilities                                              3,300,944       437,748    2,501,745
+
+DEFERRED INFLOWS OF RESOURCES                                                -        11,037            -
+
+NET POSITION
+ Net investment in capital assets                                  10,018,220          3,758    3,873,163
+ Restricted for:
+  Public safety                                                        138,997             -            -
+  Capital projects                                                     981,735             -            -
+  Industrial development                                                     -             -      429,620
+ Unrestricted                                                        2,699,488        (5,958)           -
+
+      Total net position                                         $ 13,838,440    $    (2,200) $ 4,302,783
+
+The accompanying notes are an integral part of these financial statements.                              13
+                                   DADE COUNTY, GEORGIA
+
+                                      STATEMENT OF ACTIVITIES
+
+                                       YEAR ENDED JUNE 30, 2017
+
+
+
+                                                                                 Program Revenues
+
+                                                                  Charges for       Operating        Capital
+                                                                    Services        Grants and      Grants and
+                                                   Expenses        and Fines       Contributions   Contributions
+
+GOVERNMENTAL ACTIVITIES
+ General government                            $ 3,308,368       $     330,768     $      31,760   $          -
+ Public safety                                   5,736,005             723,011         1,204,806              -
+ Highways and roads                                899,929              18,097           188,825        326,781
+ Sanitation                                        395,170             219,022                 -              -
+ Health                                            182,667              14,099                 -              -
+ Welfare                                           387,171              19,209           166,332              -
+ Housing and development                           236,229                   -                 -              -
+ Culture and recreation                            521,077                 200                 -              -
+ Interest on long-term debt                         56,613                   -                 -              -
+
+    Total primary government                   $ 11,723,229      $ 1,324,406       $ 1,591,723     $    326,781
+
+COMPONENT UNITS
+ Health Department                             $     477,053     $     131,258     $    211,776    $           -
+
+  IDA                                          $     208,757     $      75,775     $    236,228    $           -
+
+General revenues:
+ Property and ad valorem taxes
+ County sales tax
+ Wholesale beer tax
+ Other business taxes
+ Grants and contributions not
+   restricted to specific programs
+ Unrestricted investment earnings
+ Gain on sale of capital assets
+ Miscellaneous
+
+    Total general revenues and special items
+
+    Changes in net position
+
+Net position, beginning of period
+
+Net position, end of period
+
+
+The accompanying notes are an integral part of these financial statements.                                     14
+          Net (Expense) Revenue and
+            Changes in Net Position
+
+                       Component Units
+ Governmental        Health
+   Activities      Department      IDA
+
+
+ $ (2,945,840)
+   (3,808,188)
+     (366,226)
+     (176,148)
+     (168,568)
+     (201,630)
+     (236,229)
+     (520,877)
+      (56,613)
+
+    (8,480,319)
+
+
+                  $    (134,019)
+
+                                    $     103,246
+
+
+     3,760,797
+     3,862,303
+       136,662
+       912,893
+
+             -          167,580                  -
+         2,480            2,741                269
+       116,132                -                  -
+       241,884               20                  5
+
+     9,033,151          170,341                274
+
+       552,832            36,322          103,520
+
+   13,285,608            (38,522)       4,199,263
+
+ $ 13,838,440     $       (2,200) $ 4,302,783
+
+
+The accompanying notes are an integral part of these financial statements.   15
+                                    DADE COUNTY, GEORGIA
+
+                           BALANCE SHEET - GOVERNMENTAL FUNDS
+
+                                                 JUNE 30, 2017
+
+
+
+                                                                                          Capital
+                                                                       General            Projects           E-911
+ASSETS
+ Cash                                                                $ 1,879,516      $    633,823 $                 -
+ Property taxes receivable, net                                           89,592                 -                   -
+ Due from other governments                                              278,331           347,912                   -
+ Other receivables                                                       123,383                 -                   -
+ Inventory                                                                21,880                 -                   -
+ Prepaid items                                                            74,843                 -                   -
+
+      Total assets                                                     2,467,545           981,735                   -
+
+LIABILITIES
+ Accounts payable                                                        312,323                     -               -
+ Accrued liabilities                                                     208,901                     -               -
+ Unearned grant revenue                                                  250,000                     -               -
+
+      Total liabilities                                                  771,224                     -               -
+
+DEFERRED INFLOWS OF RESOURCES
+ Unavailable revenue - property taxes                                        40,111                  -               -
+
+FUND BALANCES
+ Nonspendable
+  Inventories and prepaid items                                              96,723                  -               -
+ Restricted for:
+  Public safety                                                          132,244                 -                   -
+  Capital projects                                                             -           981,735                   -
+ Unassigned                                                            1,427,243                 -                   -
+
+      Total fund balances                                              1,656,210           981,735                   -
+
+  Total liabilities, deferred inflows of resources,
+   and fund balances                                                 $ 2,467,545      $    981,735       $           -
+
+
+
+
+The accompanying notes are an integral part of these financial statements.                                           16
+                      Total
+      Law          Governmental
+     Library          Funds
+
+ $      6,753 $ 2,520,092
+            -      89,592
+            -     626,243
+            -     123,383
+            -      21,880
+            -      74,843
+
+        6,753        3,456,033
+
+
+               -       312,323
+               -       208,901
+               -       250,000
+
+               -       771,224
+
+
+               -        40,111
+
+
+
+               -        96,723
+
+        6,753          138,997
+            -          981,735
+            -        1,427,243
+
+        6,753        2,644,698
+
+
+ $      6,753      $ 3,456,033
+
+
+
+
+The accompanying notes are an integral part of these financial statements.   17
+                                    DADE COUNTY, GEORGIA
+
+       RECONCILIATION OF THE BALANCE SHEET OF GOVERNMENTAL FUNDS
+                    TO THE STATEMENT OF NET POSITION
+
+                                       YEAR ENDED JUNE 30, 2017
+
+
+Differences in amounts reported for governmental activities in the statement of
+net position on page 13:
+
+Fund balances - total governmental funds                                                   $ 2,644,698
+
+Amounts reported for governmental activities in the statement of net position are
+different because:
+
+Capital assets used in governmental activities are not
+ financial resources and, therefore, are not reported in the funds                          12,166,365
+
+Certain revenues will be collected after year end but are not
+ available soon enough to pay for the current period's expenditures
+ and therefore are reported as deferred inflows of resources in the funds                       40,111
+
+Long-term assets receivable from other governments are not due
+ until the related long-term liability is due and payable                                     1,516,986
+
+Long-term liabilities are not due and payable in the current
+ period and, therefore, are not reported in the funds. Interest
+ on long-term debt is not accrued in governmental funds, but
+ rather is recognized as an expenditure when due. All
+ liabilities, both current and long-term, are reported in the
+ statement of net position. This item consists of the following:
+   General obligation bonds                                                  $ 1,600,000
+   Capital leases                                                                548,145
+   Compensated absences                                                          342,505
+                                                                               2,490,650
+   Accrued interest payable                                                       39,070
+                                                                                             (2,529,720)
+
+   Net position of governmental activities                                                 $ 13,838,440
+
+
+
+
+The accompanying notes are an integral part of these financial statements.
+                                                                                                      18
+                                   DADE COUNTY, GEORGIA
+         STATEMENT OF REVENUES, EXPENDITURES AND CHANGES IN FUND
+                               BALANCES - GOVERNMENTAL FUNDS
+                                       YEAR ENDED JUNE 30, 2017
+
+
+
+                                                                                            Capital
+                                                                       General              Projects           E-911
+REVENUES:
+ Taxes                                                               $ 7,018,411        $ 1,893,836        $         -
+ Intergovernmental revenues                                            1,985,179                  -                  -
+ Charges for services                                                    382,956                  -            245,916
+ Fines and forfeitures                                                   412,825                  -                  -
+ Miscellaneous                                                           238,646                182                  -
+     Total revenues                                                   10,038,017          1,894,018            245,916
+EXPENDITURES:
+ Current:
+   General government                                                  2,263,995               20,016                -
+   Public safety                                                       5,619,023               52,262          781,940
+   Highways and streets                                                  527,784               20,963                -
+   Sanitation                                                            369,709                    -                -
+   Health                                                                181,959                    -                -
+   Welfare                                                               390,830                    -                -
+   Culture and recreation                                                307,924               11,469                -
+ Debt service:
+   Principal                                                                   -              514,689                -
+   Interest                                                                  488               63,347                -
+ Capital outlay                                                                -              977,204                -
+     Total expenditures                                                9,661,712            1,659,950          781,940
+ Excess (deficiency) of revenues
+ over (under) expenditures                                               376,305             234,068           (536,024)
+
+  Other financing sources (uses)
+   Proceeds from sale of capital assets                                  116,132                       -             -
+   Transfers in                                                           29,750                       -       536,024
+   Transfers out                                                        (536,024)             (29,750)               -
+     Total other financing services (uses)                              (390,142)             (29,750)         536,024
+
+  Net change in fund balances                                                (13,837)        204,318                   -
+
+FUND BALANCE - beginning of period                                     1,670,047             777,417                   -
+
+FUND BALANCE - end of period                                         $ 1,656,210        $    981,735       $           -
+
+
+
+
+The accompanying notes are an integral part of these financial statements.                                             19
+                      Total
+      Law          Governmental
+     Library          Funds
+
+ $          -      $ 8,912,247
+            -        1,985,179
+            -          628,872
+        5,416          418,241
+            -          238,828
+        5,416       12,183,367
+
+
+            -        2,284,011
+        4,403        6,457,628
+            -          548,747
+            -          369,709
+            -          181,959
+            -          390,830
+            -          319,393
+
+            -          514,689
+            -           63,835
+            -          977,204
+        4,403       12,108,005
+
+        1,013           75,362
+
+
+               -       116,132
+               -       565,774
+               -      (565,774)
+               -       116,132
+
+        1,013          191,494
+        5,740        2,453,204
+
+ $      6,753      $ 2,644,698
+
+
+
+
+The accompanying notes are an integral part of these financial statements.   20
+                                  DADE COUNTY, GEORGIA
+
+      RECONCILIATION OF THE STATEMENT OF REVENUES, EXPENDITURES
+     AND CHANGES IN FUND BALANCES OF GOVERNMENTAL FUNDS TO THE
+                       STATEMENT OF ACTIVITIES
+
+                                     YEAR ENDED JUNE 30, 2017
+
+
+Amounts reported for governmental activities in the statement
+ of activities on pages 14-15 are different because:
+
+Net change in fund balances – total governmental funds                                       $     191,494
+
+Capital outlay, reported as expenditures in governmental funds, are
+ shown as capital assets and due from other governments in the
+ statement of net position                                                                       2,228,596
+
+Depreciation expense on governmental capital assets are included in the
+ governmental activities in the statement of activities                                          (2,055,385)
+
+Certain items reported in the statement of activities do not require
+ the use of current financial resources and therefore are not reported
+ as expenditures in the governmental funds
+   Change in compensated absences                                            $    (15,935)
+   Change in long-term intergovernmental receivable                              (300,000)        (315,935)
+
+Revenues in the statement of activities that do not provide current
+ financial resources are not reported as revenues in the funds                                     (17,849)
+
+The issuance of long-term debt provides current financial resources
+ to governmental funds, while the repayment of the principal of
+ long-term debt consumes current financial resources of
+ governmental funds. Neither transaction, however, has any
+ effect on net assets. Also, governmental funds report the effect
+ of premiums and deferred amount on refundings when debt is
+ first used, whereas these amounts are deferred and amortized
+ in the statement of activities. The amount is the net effect of
+ these differences in the treatment on long-term debt and related items.
+   Principal paid on debt                                                        514,689
+   Accrued interest                                                                7,222           521,911
+
+Change in net position of governmental activities                                            $     552,832
+
+
+
+
+The accompanying notes are an integral part of these financial statements.                                21
+                                DADE COUNTY, GEORGIA
+
+      STATEMENT OF REVENUES, EXPENDITURES AND CHANGES IN FUND
+
+       BALANCE - BUDGET AND ACTUAL - GAAP BASIS - GENERAL FUND
+
+                                   YEAR ENDED JUNE 30, 2017
+
+
+
+                                                    Budgeted Amounts                           Variance with
+                                                                                   Actual          Final
+                                                 Original          Final          Amounts         Budget
+
+Revenues
+ Taxes                                         $ 7,269,600     $ 6,930,600       $ 7,018,411   $     87,811
+ Intergovernmental revenues                        585,124       1,890,878         1,985,179         94,301
+ Charges for services                              338,270         419,270           382,956        (36,314)
+ Fines and forfeitures                             305,077         323,277           412,825         89,548
+ Miscellaneous                                     151,929         377,024           238,646       (138,378)
+
+     Total revenues                              8,650,000        9,941,049      10,038,017         96,968
+
+Expenditures
+ General government –
+   Board of Equalization                             6,600            6,600           3,080           3,520
+   Registrars and elections                        170,700           92,700          92,673              27
+   Administrative                                  671,100          694,100         693,277             823
+   Tax Commissioner                                355,000          347,000         343,801           3,199
+   Tax Assessor                                    289,500          275,650         275,600              50
+   Building maintenance                            394,000          498,050         498,039              11
+   Courts and administration                        76,400           82,400          79,602           2,798
+   Maintenance shop                                151,300          146,050         145,797             253
+   Soil conservation                                33,000           35,900          35,889              11
+   Extension                                        71,300           64,450          64,421              29
+   Code enforcement officer                          1,000            1,000             211             789
+   Planning and development                         29,000           31,700          31,605              95
+
+     Total general government                    2,248,900        2,275,600       2,263,995         11,605
+
+ Highways and streets                              593,500          555,050         527,784         27,266
+
+ Sanitation                                        322,600          369,750         369,709             41
+
+
+
+
+    The accompanying notes are an integral part of these financial statements.                                22
+                              DADE COUNTY, GEORGIA
+
+    STATEMENT OF REVENUES, EXPENDITURES AND CHANGES IN FUND
+
+      BALANCE - BUDGET AND ACTUAL - GAAP BASIS - GENERAL FUND
+
+                                 YEAR ENDED JUNE 30, 2017
+
+
+
+                                                   Budgeted Amounts                            Variance with
+                                                                                    Actual         Final
+                                                 Original          Final           Amounts        Budget
+
+Health                                       $    183,200     $    183,200     $    181,959    $     1,241
+
+Welfare –
+ Welfare                                           57,700           57,700           55,273          2,427
+ Public transportation                            288,700          274,950          274,928             22
+ Economic development                              55,500           60,650           60,629             21
+
+   Total welfare                                  401,900          393,300          390,830          2,470
+
+Public safety –
+ Superior Court                                    285,900          262,650          262,623            27
+ District Attorney                                 109,300          104,000          103,990            10
+ Magistrate Court                                  153,900          146,700          146,656            44
+ Probate Court                                     250,800          243,250          243,227            23
+ Juvenile Court                                    136,600          128,600          128,577            23
+ Public Defender                                    99,000          103,350          103,308            42
+ Sheriff                                         1,708,400        1,694,300        1,686,890         7,410
+ Community watch                                    10,400           10,400            1,847         8,553
+ Jail                                            1,080,000        1,074,500        1,071,753         2,747
+ Department of Juvenile Justice                      5,200            5,200            5,147            53
+ Fire                                              195,200          188,050          182,210         5,840
+ Ambulance                                         238,500          265,900          265,869            31
+ Coroner                                            36,800           33,200           28,448         4,752
+ Animal control                                      2,400            2,400            1,507           893
+ Emergency management                               25,000        1,387,000        1,386,971            29
+
+   Total public safety                           4,337,400        5,649,500        5,619,023        30,477
+
+Culture and recreation –
+ Senior center                                     24,200           24,200           23,723            477
+ Recreation                                       157,800          193,550          193,511             39
+ Library                                           69,500           91,500           90,690            810
+
+   Total culture and recreation                   251,500          309,250          307,924          1,326
+
+
+
+
+  The accompanying notes are an integral part of these financial statements.                                 23
+                                 DADE COUNTY, GEORGIA
+
+       STATEMENT OF REVENUES, EXPENDITURES AND CHANGES IN FUND
+
+         BALANCE - BUDGET AND ACTUAL - GAAP BASIS - GENERAL FUND
+
+                                    YEAR ENDED JUNE 30, 2017
+
+
+
+                                                        Budgeted Amounts                               Variance with
+                                                                                           Actual          Final
+                                                      Original            Final           Amounts         Budget
+
+ Debt service –
+   Interest                                       $       1,000      $      1,000     $        488     $       512
+
+     Total debt service                                   1,000             1,000              488             512
+
+
+       Total expenditures                             8,340,000          9,736,650        9,661,712         74,938
+
+Excess of revenues over (under)
+ expenditures                                          310,000            204,399          376,305         171,906
+
+Other financing sources (uses)
+ Proceeds from sales of assets                          231,000           136,147           116,132         (20,015)
+ Transfers in                                                 -                 -            29,750          29,750
+ Transfers out                                         (541,000)         (340,546)         (536,024)       (195,478)
+
+   Total other financing sources                       (310,000)         (204,399)         (390,142)       (185,743)
+
+Excess of revenues and other
+ sources (under) expenditures
+ and other uses                                   $              -   $            -         (13,837) $      (13,837)
+
+Fund balance - beginning of period                                                        1,670,047
+
+Fund balance - end of period                                                          $ 1,656,210
+
+
+
+
+     The accompanying notes are an integral part of these financial statements.                                   24
+                                  DADE COUNTY, GEORGIA
+
+        STATEMENT OF REVENUES, EXPENDITURES AND CHANGES IN FUND
+
+             BALANCE - BUDGET AND ACTUAL - GAAP BASIS - E-911 FUND
+
+                                     YEAR ENDED JUNE 30, 2017
+
+
+
+                                                         Budgeted Amounts                               Variance with
+                                                                                           Actual           Final
+                                                       Original           Final           Amounts          Budget
+Revenues
+ Charges for services                              $    231,000       $   246,391     $    245,916      $      (475)
+
+   Total revenues                                       231,000           246,391          245,916             (475)
+
+Expenditures
+ Public safety –
+   Communications                                       772,000           781,950          781,940               10
+
+   Total public safety                                  772,000           781,950          781,940               10
+
+   Total expenditures                                   772,000           781,950          781,940               10
+
+Excess of revenues over (under)
+ expenditures                                           (541,000)         (535,559)        (536,024)           (465)
+
+Other financing sources
+ Transfers in                                           541,000           535,559          536,024              465
+
+Excess of revenues and other
+ sources over expenditures
+ and other uses                                    $              -   $           -                 -   $          -
+
+Fund balance - beginning of period                                                                  -
+
+Fund balance - end of period                                                          $             -
+
+
+
+
+      The accompanying notes are an integral part of these financial statements.                                   25
+                                  DADE COUNTY, GEORGIA
+
+        STATEMENT OF REVENUES, EXPENDITURES AND CHANGES IN FUND
+
+      BALANCE - BUDGET AND ACTUAL - GAAP BASIS - LAW LIBRARY FUND
+
+                                     YEAR ENDED JUNE 30, 2017
+
+
+
+                                                         Budgeted Amounts                            Variance with
+                                                                                           Actual        Final
+                                                       Original           Final           Amounts       Budget
+Revenues
+   Fines and forfeitures                           $       7,000      $     7,000     $      5,416   $     (1,584)
+
+   Total charges for services                              7,000            7,000            5,416         (1,584)
+
+   Total revenues                                          7,000            7,000            5,416         (1,584)
+
+Expenditures
+ Public safety –
+   Law library                                             7,000            7,000            4,403         2,597
+
+   Total public safety                                     7,000            7,000            4,403         2,597
+
+   Total expenditures                                      7,000            7,000            4,403         2,597
+
+Excess of revenues and other
+ sources over expenditures
+ and other uses                                    $              -   $           -          1,013   $     1,013
+
+Fund balance - beginning of period                                                           5,740
+
+Fund balance - end of period                                                          $      6,753
+
+
+
+
+      The accompanying notes are an integral part of these financial statements.                                26
+                                    DADE COUNTY, GEORGIA
+
+             STATEMENT OF FIDUCIARY NET POSITION - FIDUCIARY FUNDS
+
+                                                 JUNE 30, 2017
+
+
+
+                                                                             Private Purpose     Agency
+                                                                              Trust Funds        Funds
+
+  Assets
+   Cash                                                                      $      62,612     $ 752,885
+   Restricted cash                                                                 106,445             -
+   Property taxes receivable                                                             -       265,058
+
+      Total assets                                                           $     169,057     $ 1,017,943
+
+  Liabilities
+   Payables to other governments                                             $            -    $ 805,214
+   Other payables                                                                  109,722       212,729
+
+      Total liabilities                                                            109,722      1,017,943
+
+  Net Position
+   Held in trust for others                                                         59,335                -
+
+      Total liabilities and net position                                     $     169,057     $ 1,017,943
+
+
+
+
+The accompanying notes are an integral part of these financial statements.                                    27
+                                    DADE COUNTY, GEORGIA
+
+    STATEMENT OF CHANGES IN FIDUCIARY NET POSITION - FIDUCIARY FUNDS
+
+                                       YEAR ENDED JUNE 30, 2017
+
+
+
+                                                                             Private Purpose
+                                                                              Trust Funds
+
+Additions
+ Sales of commissary goods                                                   $     185,675
+
+    Total additions                                                                185,675
+
+Deductions
+ Supplies purchased for jail commissary                                            188,988
+
+    Total deductions                                                               188,988
+
+Change in Net Position                                                              (3,313)
+
+Net position at beginning of period                                                 62,648
+
+Net position at end of period                                                $      59,335
+
+
+
+
+The accompanying notes are an integral part of these financial statements.                28
+                               DADE COUNTY, GEORGIA
+
+                            NOTES TO FINANCIAL STATEMENTS
+
+                                            JUNE 30, 2017
+
+
+NOTE 1 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES
+
+     The basic financial statements of Dade County, Georgia, have been prepared in conformity with
+     generally accepted accounting principles (GAAP) as applied to government units. The GASB is the
+     accepted standard-setting body for establishing governmental accounting and reporting principles. The
+     significant accounting policies of the County are described below.
+
+     Reporting Entity
+
+     Dade County, Georgia, is a legal subdivision of the State and operates under the laws of the State of
+     Georgia. Effective January 1, 2006, the commission structure changed to an at-large, elected county
+     executive, who serves as the chairman of the commission, and four part-time commissioners elected
+     by district.
+
+     The financial statements of the County have been prepared in accordance with GAAP as applied to
+     governmental units. The GASB periodically updates its codification of the existing Governmental
+     Accounting and Financial Reporting Standards which, along with the subsequent GASB
+     pronouncements (Statements and Interpretations), constitutes GAAP for governmental units.
+
+     In evaluating how to define the government, for financial reporting purposes, management has
+     considered all potential component units. The decision to include a potential component unit in the
+     reporting entity was made by applying the criteria set forth in GASB Statement No. 61, “The
+     Financial Reporting Entity: Omnibus – An Amendment of GASB Statements No. 14 and No. 34,” and
+     GAAP. This statement requires that the financial statements present Dade County, Georgia (the
+     primary government) and any component units. Component units generally are legally separate
+     entities for which a primary government is financially accountable. Financial accountability ordinarily
+     involves meeting one of the following criteria: the primary government is accountable for the
+     component unit (i.e., the primary government appoints the voting majority of the component unit
+     board and the primary government is able to impose its will upon the potential component unit) or
+     there is a possibility that the component unit may provide specific financial benefits or impose specific
+     financial burdens on the primary government. Blended component units, although legally separate
+     entities, are, in substance, part of the government’s operations. Discretely-presented component units
+     are reported in a separate column from the primary government in the government-wide financial
+     statements to emphasize they are legally separate from the County.
+
+     Discretely-Presented Component Unit - Dade County Health Department
+
+     The Dade County Health Department provides health care services and health education to the
+     residents of Dade County, Georgia. The Board of the Health Department is composed of seven
+     members, four of which are appointed by the Dade County Commission. The Commission has
+     authority over the budget of the Health Department and is responsible for setting fee rates for services
+     the Health Department provides. Complete financial statements may be obtained at the Dade County
+     Health Department’s administrative office at: Dade County Health Department, 71 Case Avenue,
+     Trenton, Georgia 30752.
+
+     (Continued)
+
+                                                                                                           29
+                               DADE COUNTY, GEORGIA
+
+                           NOTES TO FINANCIAL STATEMENTS
+
+                                           JUNE 30, 2017
+
+
+NOTE 1 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+     Discretely-Presented Component Unit - Dade County Industrial Development Authority
+
+     The Dade County Industrial Development Authority (Authority) was created on March 17, 1967, by
+     the General Assembly of the State of Georgia under Article XIII, Section I, Paragraph I of the
+     Constitution of Georgia of 1945, as amended. The Authority was created for the purpose of
+     encouraging and promoting the expansion and development of industrial and commercial facilities in
+     Dade County. The Authority's primary function is to relieve insofar as possible unemployment within
+     the boundaries of Dade County, and to that end may acquire by purchase or gift any building or
+     structure within the limits of Dade County suitable for use as a factory, mill, shop, processing plant,
+     assembly plant, or fabricating plant, including all necessary and appurtenant lands, and all necessary
+     or useful furnishings, machinery and equipment. The sources of revenue for the Authority are
+     proceeds from the sale of land, rental income, and fees and payments received from new and existing
+     industries and commercial facilities as part of tax abatement agreements. The Authority does not issue
+     separate financial statements.
+
+     Other Organizations
+
+     The following related organizations are excluded from the financial reporting entity because the
+     County is not financially accountable for them:
+
+                           Primary Health Care of Dade County
+                           The Development Authority of Dade County
+                           Dade County Department of Family and Children’s Services
+                           Hutcheson Medical Center, Inc.
+
+     The County appoints a voting majority of the Dade County Department of Family and Children’s
+     Services’ board. The following organizations are not related and did not meet the criteria for inclusion
+     in these financial statements:
+
+                           Dade County Board of Education
+                           Dade County Water and Sewer Authority
+
+     (Continued)
+
+
+
+
+                                                                                                          30
+                               DADE COUNTY, GEORGIA
+
+                            NOTES TO FINANCIAL STATEMENTS
+
+                                            JUNE 30, 2017
+
+
+NOTE 1 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+     Measurement Focus, Basis of Accounting and Basis of Presentation
+
+     The accounts of the County are organized on the basis of funds, each of which is considered to be a
+     separate accounting entity. The operations of each fund are accounted for with a separate set of self-
+     balancing accounts that comprise its assets, liabilities, fund equity, revenue and expenditures or
+     expenses as appropriate. Governmental resources are allocated to and accounted for in individual
+     funds based on the purpose for which they are to be spent and the means by which spending activities
+     are controlled.
+
+     The basic financial statements of the County are composed of the following:
+
+        Government-wide financial statements
+        Fund financial statements
+        Notes to the financial statements
+
+     Government-wide Financial Statements
+
+     The County’s government-wide financial statements include a Statement of Net Position and a
+     Statement of Activities that report information on all nonfiduciary activities of the primary government
+     and its component units. The effect of interfund activity has been removed from these statements.
+     These statements present a summary of governmental activities for the County. They also include
+     separate columns for information on the County’s discretely-presented component units.
+
+     These statements are presented on an “economic resources measurement focus” and the accrual basis
+     of accounting, as are the fiduciary fund financial statements. Accordingly, all of the County’s assets
+     and liabilities, including capital assets as well as infrastructure assets and long-term liabilities, are
+     included in the accompanying Statement of Net Position. The Statement of Activities presents changes
+     in net position. Under the accrual basis of accounting, revenues are recognized in the period in which
+     they are earned while expenses are recognized in the period in which the liability is incurred. The
+     types of transactions reported as program revenues for the County are reported in three categories 1)
+     charges for services; 2) operating grants and contributions; and 3) capital grants and contributions.
+     Expenses are classified by function for governmental activities. Administrative overhead charges are
+     made to various functions and are included in direct expenses. When an expense is incurred for which
+     both restricted and unrestricted net position are available, restricted resources are applied first.
+
+     The financial statements of the County have been prepared in accordance with GAAP as applied to
+     governmental units. The GASB is the standard-setting body for governmental accounting and financial
+     reporting.
+
+     (Continued)
+
+
+
+
+                                                                                                           31
+                               DADE COUNTY, GEORGIA
+
+                           NOTES TO FINANCIAL STATEMENTS
+
+                                           JUNE 30, 2017
+
+
+NOTE 1 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+     Government Fund Financial Statements
+
+     Government fund financial statements include a Balance Sheet and a Statement of Revenues,
+     Expenditures and Changes in Fund Balances for all major governmental funds. An accompanying
+     schedule is presented to reconcile and explain the differences in fund balances and changes in fund
+     balances as presented in these statements to the net position and changes in net position presented in
+     the government-wide financial statements. The County has presented all major funds that met those
+     qualifications.
+
+     All governmental funds are accounted for on a spending or “current financial resources” measurement
+     focus and the modified accrual basis of accounting. Accordingly, only current assets and current
+     liabilities are included on the Balance Sheet. The Statement of Revenues, Expenditures and Changes
+     in Fund Balances present increases (revenues and other financing sources) and decreases
+     (expenditures and other financing uses) in the current assets. Under the modified accrual basis of
+     accounting, revenues are recognized in the accounting period in which they become both measurable
+     and available for financial expenditures of the current period. Accordingly, revenues are recognized
+     when received in cash, except that revenues subject to accrual (generally sixty days after year-end) are
+     recognized when due. The primary revenue sources, which have been treated as susceptible to accrual
+     by the County, are property tax and sales tax. Expenditures are recorded in the accounting period in
+     which the related fund liability is incurred.
+
+     The Dade County, Georgia reports the following major governmental funds:
+
+             General Fund. The general fund is the County’s primary operating fund. It accounts for all
+             financial resources of the general government, except those required to be accounted for in
+             another fund.
+
+             Capital Projects Fund. This fund accounts for the accumulation of resources provided by the
+             SPLOST, approved by the voters of Dade County, for use in the purchase or construction of
+             capital assets such as buildings, playgrounds, roads, bridges or sewers.
+
+             Special Revenue Funds. The E-911 fund accounts for the revenues and costs incurred by the
+             County’s Emergency Communications District (E-911). Separate accounting is required due
+             to legal, regulatory, or administrative action. The Law Library Fund is established according
+             to official Code of Georgia Annotated (O.C.G.A.) Title 36-15. Revenue is collected from
+             court costs and must be spent on books, periodicals, etc.
+
+     (Continued)
+
+
+
+
+                                                                                                          32
+                               DADE COUNTY, GEORGIA
+
+                           NOTES TO FINANCIAL STATEMENTS
+
+                                           JUNE 30, 2017
+
+
+NOTE 1 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+     Additionally, the County reports the following fund types:
+
+     The private-purpose trust fund is used to account for resources held in trust for the following:
+
+             Inmate Trust. This fund accounts for inmate’s funds to be used on concessions. The
+             concession profits are to be spent on inmate maintenance.
+
+     The agency funds account for the accumulation and distribution of funds performed by officers of the
+     County for the benefit of other governments.
+
+             Tax Commissioner. This fund accounts for the collection of property taxes and other local
+             taxes levied by the County Commission, County School Board and the State. Taxes collected
+             are remitted on a monthly basis to the respective taxing authority.
+
+             Clerk of Superior Court, Magistrate Court, Probate Court and Juvenile Court. These
+             funds account for the collection of court fines and costs levied within the jurisdictional
+             powers of the elected officials. Amounts collected are disbursed on a monthly basis as
+             prescribed by state law.
+
+     Budgets and budgetary accounting. Budgets are adopted on a basis consistent with generally
+     accepted accounting principles. An annual appropriated budget is adopted for the general fund, E-911
+     special revenue fund, and the law library special revenue fund. All annual appropriations lapse at
+     fiscal year-end. Budgeted amounts are as originally adopted, or as amended by the Board.
+
+     Cash and cash equivalents. Cash and cash equivalents for balance sheet purposes, consist of demand
+     deposits and certificates of deposits with an original maturity of three months or less, and short term
+     investments.
+
+     Restricted cash. In the Fiduciary Funds, restricted cash balances are composed of amounts held by
+     the Clerk of Superior Court for the Indigent Defense Council, as well as cash bonds held in the Inmate
+     Trust Fund.
+
+     (Continued)
+
+
+
+
+                                                                                                         33
+                              DADE COUNTY, GEORGIA
+
+                           NOTES TO FINANCIAL STATEMENTS
+
+                                           JUNE 30, 2017
+
+
+NOTE 1 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+     Inventories and prepaid items. Inventories are valued at cost, which approximates market value
+     using the first-in, first-out (FIFO) method. Inventories consist of expendable supplies held for
+     consumption. The costs are recorded as expenditures at the time individual inventory items are used
+     (consumption method).
+
+     Certain payments to vendors reflect costs applicable to future accounting periods and are recorded as
+     prepaid items in both the government-wide and fund financial statements. The cost of prepaid items is
+     recorded as expenditures/expenses when consumed rather than when purchased.
+
+     Property taxes. Under State law, a subdivision of the State may levy a property tax. Property tax
+     revenues are recognized on the modified accrual basis. Real and personal property taxes are levied
+     after acceptance of the County’s tax digest by the State of Georgia Department of Revenue. Property
+     taxes were levied then mailed on September 25, 2017. The taxes were based on January 1, 2017,
+     assessed values and were due December 21, 2017, after which date liens can be attached. Motor
+     vehicle taxes are assessed January 1, based on values on January 1; due dates are based on the birth
+     date of the registered owner.
+     The property tax calendar applicable to the current fiscal year is as follows:
+
+       Lien date                                                              May 20
+       Levy date                                                          November 1
+       Tax bills mailed                                                  September 25
+       Payment due dates                            September 25 through December 20
+       Delinquency date                                                  December 21
+
+     The County-wide tax rate for the 2016 levy year was $23.99 per $1,000 of assessed value which
+     includes the separately assessed County school tax of $15.51, the County government rate of $8.48.
+     The assessed value of property is approximately forty percent of the appraised (or estimated market)
+     value.
+
+     The allowance for uncollectible taxes at June 30, 2017, was $3,510.
+
+     Compensated absences. It is the County’s policy to permit employees to accumulate earned but
+     unused vacation benefits. Vacation pay is accrued when incurred in the government-wide financial
+     statements. A liability for this amount is reported in governmental funds only if it has matured.
+
+     The County’s sick time policy does not allow for the accumulation of sick time benefits.
+
+     (Continued)
+
+
+
+
+                                                                                                       34
+                               DADE COUNTY, GEORGIA
+
+                            NOTES TO FINANCIAL STATEMENTS
+
+                                            JUNE 30, 2017
+
+
+NOTE 1 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+     Capital assets. Capital assets, including infrastructure additions are recorded at historical cost.
+     General infrastructure assets acquired prior to July 1, 2003, are not reported in the basic financial
+     statements. Contributed capital assets are recorded at their estimated fair market value on the date
+     contributed. Capital assets include public domain infrastructure assets consisting of roads, bridges,
+     streets and sidewalks, sewers, lighting systems and drainage systems. The County defines capital
+     assets as assets with an initial, individual cost of more than $1,000 ($10,000 for infrastructure assets)
+     and an estimated useful life of three years or more.
+
+     Additions, improvements, capital assets resulting from capital leases and other capital outlays that
+     significantly extend the useful life of an asset are capitalized. Other costs incurred for repairs and
+     maintenance are expensed as incurred. Depreciation on capital assets is calculated on the straight-line
+     basis over the following estimated useful lives:
+                                                                               Useful Life
+
+       Building, improvements, parks and playgrounds                             10-50 years
+       Infrastructure                                                               50 years
+       Equipment                                                                  5-20 years
+       Vehicles                                                                      5 years
+
+     Long-term obligations. In the Government-wide financial statements, long-term debt and other long-
+     term obligations are reported as liabilities in the applicable governmental activities statement of net
+     position. Similarly, long-term debt and other obligations of the County are recorded as liabilities in the
+     appropriate fund. Bond premiums and discounts are deferred and amortized over the life of the bonds
+     using the effective interest method. Bond issuance costs are expensed as incurred.
+
+     In the fund financial statements, governmental fund types recognize bond premiums and discounts, as
+     well as bond issuance costs, during the current period. The face amount of debt issued is reported as
+     other financing sources. Premiums received on debt issuances are reported as other financing sources
+     while discounts on debt issuances are reported as other financing uses. Issuance costs, whether or not
+     withheld from the actual debt proceeds received, are reported as debt service expenditures.
+
+     (Continued)
+
+
+
+
+                                                                                                            35
+                               DADE COUNTY, GEORGIA
+
+                            NOTES TO FINANCIAL STATEMENTS
+
+                                            JUNE 30, 2017
+
+
+NOTE 1 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (Continued)
+
+     Fund Financial Statements. The County implemented GASB Statement No. 54, Fund Balance
+     Reporting and Governmental Fund Type Definitions, as of the year ended June 30, 2011.
+
+     In the fund financial statements, fund balance consists of nonspendable fund balance which includes
+     amounts that cannot be spent because they are not in spendable form, or they are legally or
+     contractually required to be maintained intact. Restricted fund balances are amounts restricted to
+     specific purposes. The committed fund balance classification includes amounts that can be used only
+     for the specific purposes determined by a formal action of the government’s highest level of decision-
+     making authority. The County Commission is the highest level of decision-making authority for the
+     government that can, by adoption of an ordinance prior to the end of the fiscal year, commit fund
+     balance. Once adopted, the limitation imposed by the ordinance remains in place until a similar action
+     is taken (the adoption of another ordinance) to remove or revise the limitation. Assigned fund balances
+     are amounts the County intends to use for a specific purpose but is neither restricted nor committed.
+     The County Commission has authority to assign fund balance. Unassigned fund balance represents
+     fund balance that has not been assigned to other funds and has not been restricted, committed, or
+     assigned to specific purposes within the General Fund.
+
+     When restricted and other fund balance resources are available for use, it is the County’s policy to use
+     restricted resources first, followed by committed, assigned, and unassigned amounts.
+
+     GASB Standards. GASB Statement No. 72, establishes general principles for measuring fair value
+     and standards of accounting and financial reporting for assets and liabilities measured at fair value.
+     This standard supersedes previous 62 statements as they relate to measuring fair value of certain assets
+     and liabilities.
+
+     GASB Statement No. 76, addresses changes made to the hierarchy of generally accepted accounting
+     principles. This standard supersedes Statement No. 55 and reduces the hierarchy from four to two
+     categories.
+
+     Estimates. The preparation of financial statements in conformity with generally accepted accounting
+     principles requires management to make estimates and assumptions. These assumptions affect the
+     reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at the date
+     of the financial statements and the reported amounts of revenues and expenses during the reporting
+     period. Actual results could differ from those estimates.
+
+NOTE 2 – CASH DEPOSITS AND INVESTMENTS
+
+     The County has defined cash and cash equivalents to include cash on hand, demand deposits, cash
+     with fiscal agent, and certificates of deposits. Investments are stated at cost, which approximates fair
+     value. State statutes authorize the County to invest in obligations guaranteed by the U.S. Government
+     and agencies of the U.S. Government; obligations of any political subdivision of any state; certificates
+     of deposit or time deposits of any national state bank or savings and loan which have deposits insured
+     by the Federal Deposit Insurance Corporation (FDIC) or Federal Savings and Loan Insurance
+     Corporation (FSLIC); prime bankers acceptances; repurchase agreements; and the Georgia fund 1.
+     (Continued)
+                                                                                                            36
+                                  DADE COUNTY, GEORGIA
+
+                            NOTES TO FINANCIAL STATEMENTS
+
+                                              JUNE 30, 2017
+
+
+NOTE 2 – CASH DEPOSITS AND INVESTMENTS (Continued)
+
+     The County, during the period, invested funds in certificate of deposits. At June 30, 2017, the carrying
+     amount of the County’s deposits was $3,493,806 and the bank balance was $3,185,805. The bank
+     balance is categorized below as to credit risk. Category 1 includes deposits either covered by federal
+     depository insurance, by collateral held by the County’s agent in the County’s name or by the Federal
+     Reserve Banks acting as third party agents. Category 2 includes deposits covered by collateral held by
+     the pledging bank’s agent in the County’s name. Category 3 includes deposits either uninsured,
+     uncollateralized or covered by collateral held by the pledging bank or its agent, but not in the County’s
+     name. All of the County’s deposits were category 1 and insured.
+
+     Fair value investments classified at Level 1 of the fair value hierarchy are valued using process quoted
+     in active markets for those securities. Fair value investments classified as Level 2 of the fair value
+     hierarchy are valued using the active market rates for the underlying securities. Fair value investments
+     classified as Level 3 of the fair value hierarchy are valued using non-observable inputs. All of the
+     County's investments are considered Level 1 investments.
+
+NOTE 3 – CAPITAL ASSETS
+
+     Capital asset activity for the year ended June 30, 2017, is as follows:
+
+                                              Balance                                          Balance
+                                              June 30,                                         June 30,
+                                               2016             Additions      Retirements      2017
+     Primary Government:
+     Non-depreciable assets
+      Land                                $       805,166   $       50,000     $          - $   855,166
+      Construction-in-process                     200,720           56,909                -     257,629
+       Total non-depreciable assets             1,005,886          106,909                -   1,112,795
+     Depreciable assets
+      Buildings and
+       improvements                           12,367,697            77,505                -    12,445,202
+      Machinery and
+       equipment                              10,719,213         1,794,425         315,765     12,197,873
+      Roads, bridges and
+       other infrastructure                    6,101,328           201,343               -      6,302,671
+      Parks and playgrounds                      922,231            48,414           9,235        961,410
+       Total depreciable assets               30,110,469         2,121,687         325,000     31,907,156
+     Less accumulated depreciation for:
+      Buildings and improvements               7,078,072         1,073,921               -      8,151,993
+      Machinery and equipment                  8,762,119           506,045         315,765      8,952,399
+      Roads, bridges and infrastructure        2,413,190           466,601               -      2,879,791
+      Parks and playgrounds                      869,820             8,818           9,235        869,403
+       Total accumulated depreciation         19,123,201         2,055,385         325,000     20,853,586
+
+       Total depreciable assets               10,987,268            66,302                -    11,053,570
+
+     Capital assets, net                  $ 11,993,154      $      173,211     $          - $ 12,166,365
+
+     (Continued)
+                                                                                                            37
+                                   DADE COUNTY, GEORGIA
+
+                             NOTES TO FINANCIAL STATEMENTS
+
+                                             JUNE 30, 2017
+
+
+NOTE 3 – CAPITAL ASSETS (Continued)
+
+                                             Balance                                             Balance
+                                             June 30,                                            June 30,
+                                              2016             Additions       Retirements        2017
+      Industrial Development Authority:
+      Non-depreciable assets
+       Land                              $     5,337,885   $            -      $         - $ 5,337,885
+       Construction-in-process                   443,649          253,935                -     697,584
+        Total non-depreciable assets           5,781,534          253,935                -   6,035,469
+      Depreciable assets
+       Buildings                                356,182                    -             -         356,182
+        Total depreciable assets                356,182                    -             -         356,182
+      Less accumulated depreciation for:
+       Buildings                                  7,611             9,132                -          16,743
+        Total accumulated depreciation            7,611             9,132                -          16,743
+
+        Total depreciable assets                348,571            (9,132)               -         339,439
+
+      Capital assets, net                $     6,130,105   $      244,803      $         - $ 6,374,908
+
+                                             Balance                                             Balance
+                                             June 30,                                            June 30,
+                                              2016             Additions       Retirements        2017
+      Dade County Health Department:
+      Depreciable assets
+       Machinery and equipment           $        6,500    $               -   $         - $         6,500
+        Total depreciable assets                  6,500                    -             -           6,500
+      Less accumulated depreciation for:
+       Machinery and equipment                    2,309               433                -           2,742
+        Total accumulated depreciation            2,309               433                -           2,742
+
+        Total depreciable assets                  4,191              (433)               -           3,758
+
+      Capital assets, net                $        4,191    $         (433)     $         - $         3,758
+
+      Depreciation expense is charged to functions as follows:
+
+      Primary Government - Governmental Activities:
+        General government                                                                   $   789,842
+        Public safety                                                                            713,161
+        Highways and streets                                                                     317,007
+        Sanitation                                                                                27,471
+        Health                                                                                       708
+        Welfare                                                                                    1,915
+        Culture and recreation                                                                   205,281
+                                                                                             $ 2,055,385
+
+      Industrial Development Authority                                                       $       9,132
+      Dade County Health Department                                                          $         433
+
+                                                                                                             38
+                               DADE COUNTY, GEORGIA
+
+                            NOTES TO FINANCIAL STATEMENTS
+
+                                            JUNE 30, 2017
+
+
+NOTE 4 – RETIREMENT PLAN – DEFINED CONTRIBUTION PLAN
+
+     The County has adopted a deferred compensation plan with the assets being held in trust for the
+     exclusive benefit of participants and their beneficiaries and is being administered by GEBCorp, a
+     subsidiary of ACCG. The Plan was created in accordance with Internal Revenue Code Section 457(b)
+     and is considered a defined contribution plan. The County has no fiduciary relationship with the trust
+     and the plan’s assets are not reported in the County’s financial statements. All full-time employees of
+     the County that have completed six months of service to the County are eligible to participate.
+
+     In accordance with Dade County’s policies and procedures manual, the Plan requires that the County
+     matches 100% of the first 3% of the employee’s salary deferral. The Dade County Commission acts as
+     the trustee for the plan and can amend the Plan provisions and contribution requirements at any time.
+     Vesting in the plan follows a six-year graduated schedule.
+
+     For year ended June 30, 2017, the County (employer) and employees contributed $175,068.
+
+NOTE 5 – LONG-TERM OBLIGATIONS
+
+     Primary Government:
+
+     Debt related to governmental activities as of June 30, 2017, consisted of the following:
+
+     General Obligation Bonds
+
+     The County periodically issues general obligation bonds for the acquisition and construction of major
+     capital facilities. These bonds are direct obligations and are backed by the full faith and credit of the
+     County. These bonds are generally issued as 5 to 15-year serial bonds. General obligation bonds are
+     summarized by issue as follows:
+
+                                         Original           Interest           Final           Principal
+        Series                           Principal           Rates            Maturity       June 30, 2017
+
+     Series 2015                      $ 1,900,000              2.23%          10/01/21        $ 1,600,000
+      Total                           $ 1,900,000                                             $ 1,600,000
+
+     Debt service requirements to maturity for the general obligation bonds of the County are as follows:
+
+                                              Principal           Interest           Total
+
+       2018                                  $   305,000      $      32,279      $   337,279
+       2019                                      315,000             25,366          340,366
+       2020                                      320,000             18,286          338,286
+       2021                                      325,000             11,094          336,094
+       2022                                      335,000              3,735          338,735
+                                             $ 1,600,000      $      90,760      $ 1,690,760
+
+     (Continued)
+                                                                                                             39
+                               DADE COUNTY, GEORGIA
+
+                           NOTES TO FINANCIAL STATEMENTS
+
+                                           JUNE 30, 2017
+
+
+NOTE 5 – LONG-TERM OBLIGATIONS (Continued)
+
+     Interest expense for year ended June 30, 2017, charged to governmental activities expense, for bond
+     interest only, was $39,025.
+
+     Capital Lease Payable
+
+     On March 1, 2013, the County entered into a capital lease agreement with SunTrust Equipment
+     Finance & Leasing Corp to purchase and refinance energy efficient/energy consumption savings
+     equipment. The County is obligated under the agreement to repay the lease in installments consisting
+     of principal repayments and interest payable annually for a 13 year term in certain amounts and on
+     certain dates as specified in the agreement. The economic substance of the lease is that the County is
+     financing the equipment through the lease in the amount of $700,894 at an interest rate of 3.06%.
+
+     On July 25, 2011, the County entered into a capital lease agreement with Bancorp South Finance to
+     purchase an excavator. The County is obligated under the agreement to repay the lease in installments
+     consisting of principal repayments and interest payable annually for a 5-year term in certain amounts
+     and on certain dates as specified in the agreement. The equipment may be purchased at the end of the
+     lease term for one dollar. The economic substance of the lease is that the County is financing the
+     equipment through the lease in the amount of $292,380 at an interest rate of 3.19%.
+
+     On January 15, 2012, the County entered into a capital lease agreement with Pinnacle Public Finance
+     to purchase E-911 hardware and software. The County is obligated under the agreement to repay the
+     lease in installments consisting of principal repayments and interest payable annually for a 5-year term
+     in certain amounts and on certain dates as specified in the agreement. The equipment may be
+     purchased at the end of the lease term for one dollar. The economic substance of the lease is that the
+     County is financing the equipment through the lease in the amount of $561,061 at an interest rate of
+     3.80%.
+
+     Total assets acquired through capital leases at June 30, 2017 include machinery and equipment at a
+     cost of $1,640,222, and accumulated depreciation of $852,241. This year, $176,552 was included in
+     depreciation expense.
+
+     Minimum future lease payments required to maturity for the capital lease payables of the County are as
+     follows:
+           2018                                                                           $    62,997
+           2019                                                                                64,997
+           2020                                                                                66,997
+           2021                                                                                68,997
+           2022                                                                                70,997
+           2023-2026                                                                          303,988
+                                                                                              638,973
+           Less imputed interest                                                               90,828
+           Present value of minimum future lease payments                                 $ 548,145
+
+     (Continued)
+
+                                                                                                          40
+                               DADE COUNTY, GEORGIA
+
+                            NOTES TO FINANCIAL STATEMENTS
+
+                                            JUNE 30, 2017
+
+
+NOTE 5 – LONG-TERM OBLIGATIONS (Continued)
+
+     Industrial Development Authority:
+
+     Debt related to the Industrial Development Authority as of June 30, 2017, consisted of the following:
+
+     General Obligation Bonds
+
+     The County periodically issues general obligation bonds for the acquisition and construction of major
+     capital facilities. These bonds are direct obligations and are backed by the full faith and credit of the
+     County. These bonds are generally issued as 5 to 15-year serial bonds. General obligation bonds are
+     summarized by issue as follows:
+
+                                          Original          Interest           Final           Principal
+        Series                            Principal          Rates            Maturity       June 30, 2017
+
+     Series 2013A                     $   645,000              6.10%          10/01/28        $   555,000
+     Series 2013B                       1,935,000              3.95%          10/01/28          1,630,000
+      Total                           $ 2,580,000                                             $ 2,185,000
+
+     Debt service requirements to maturity for the general obligation bonds of the County are as follows:
+
+                                              Principal           Interest           Total
+
+       2018                                  $   145,000      $      95,000      $   240,000
+       2019                                      150,000             88,421          238,421
+       2020                                      155,000             81,645          236,645
+       2021                                      160,000             74,617          234,617
+       2022                                      165,000             67,339          232,339
+       2022-2026                                 960,000            214,374        1,174,374
+       2027-2029                                 450,000             20,714          470,714
+                                             $ 2,185,000      $     642,110      $ 2,827,110
+
+     Conduit Debt Obligations
+
+     From time to time, the Industrial Development Authority of Dade County has issued bonds to provide
+     financial assistance to private-sector entities for the acquisition and construction of industrial and
+     commercial facilities deemed to be in the public interest. The bonds are secured by the property
+     financed and are payable solely from payments received on the underlying mortgage loans. Upon
+     repayment of the bonds, ownership of the acquired facilities transfers to the private-sector entity
+     served by the bond issuance. Neither the County, the State, nor any political subdivision thereof is
+     obligated in any manner for repayment of the bonds. Accordingly, the bonds are not reported as
+     liabilities in the accompanying financial statements.
+
+     (Continued)
+
+
+                                                                                                             41
+                              DADE COUNTY, GEORGIA
+
+                          NOTES TO FINANCIAL STATEMENTS
+
+                                         JUNE 30, 2017
+
+
+NOTE 5 – LONG-TERM OBLIGATIONS (Continued)
+
+     Conduit Debt Obligations (Continued)
+
+     The Industrial Development Authority currently has three (3) outstanding bond issues, the original
+     amounts of which were $56,500,000. Industrial Development Authority has no means of determining
+     the outstanding amount of these bonds.
+
+     Notes and Loans Payable
+
+     Bank of Dade - In September 2015, the Industrial Development Authority entered into an agreement
+     with the Bank of Dade for the purpose of purchasing a building. The original loan balance was
+     $371,198 with an interest rate of 4.25%. Monthly payments of $3,803 are payable over a two-year
+     period commencing on October 17, 2015 and ending on August 17, 2017. A final payment of
+     $312,824 is due on September 17, 2017. The balance as of June 30, 2017 is $316,745.
+
+     Changes in long-term liabilities. During the year ended June 30, 2017, the following changes
+     occurred in long-term liabilities:
+
+     Primary Government:
+                                 Balance                         Balance
+                                 June 30,                        June 30, Due Within
+                                    2016   Additions Reductions   2017     One Year
+     General obligation bonds   $1,900,000 $        - $ 300,000 $1,600,000 $ 305,000
+     Capital lease                 762,834          -   214,689    548,145    46,227
+     Compensated absences          326,570   342,505    326,570    342,505   342,505
+                                $2,989,404 $ 342,505 $ 841,259 $2,490,650 $ 693,732
+
+     Debt service requirements for general obligation bonds, notes payable and other debt are met by the
+     General Fund and Capital Projects Fund. Compensated absences are liquidated by the General Fund.
+
+     Industrial Development Authority:
+
+                                 Balance                         Balance
+                                 June 30,                        June 30, Due Within
+                                    2016   Additions Reductions   2017     One Year
+     General obligation bonds   $2,320,000 $        - $ 135,000 $2,185,000 $ 145,000
+     Notes and loans payable       348,176          -    31,431    316,745   316,745
+                                $2,668,176 $        - $ 166,431 $2,501,745 $ 461,745
+
+
+
+
+                                                                                                     42
+                               DADE COUNTY, GEORGIA
+
+                            NOTES TO FINANCIAL STATEMENTS
+
+                                            JUNE 30, 2017
+
+
+NOTE 6 – FUND BALANCE
+
+     Restrictions of fund balance of governmental funds are created to either satisfy legal covenants that
+     require that a portion of the fund balance be segregated or identify the portion of the fund balance that
+     is not appropriated for future expenditures. Specific restrictions of fund balance accounts are as
+     follows:
+
+     General Fund. Restricted fund balance totals $132,244 which is restricted for public safety purposes.
+     The detail of general fund restrictions is summarized below.
+
+             Restricted for Jail Operations. This restriction was created for unexpended fines which are
+             required to be used for jail staffing and operations. The amount restricted at June 30, 2017,
+             totals $16,513.
+
+             Restricted for Drug Control. This restriction was established by local ordinance for funds to
+             be used for drug enforcement activities. The amount restricted at June 30, 2017, totals $0.
+
+             Restricted for Drug Awareness. This restriction was established for portions of fines which
+             are required to be used for establishing a community program for counseling or education
+             regarding drug and substance abuse. The amount restricted at June 30, 2017, totals $79,206.
+
+             Restricted for Juvenile Services. This restriction was established for funds required to be
+             used for providing various juvenile services in the County. The amount restricted at June 30,
+             2017, totals $25,529.
+
+             Restricted Sherriff and Victim Assistance. This restriction was established for portion of
+             fines which are required to be used for the Sheriff’s Department in establishing and operating
+             a victim’s assistance program. The amount restricted at June 30, 2017, totals $10,996.
+
+     Capital Projects Fund. Fund balance totals $981,735 which is restricted for special purpose local
+     option sales tax capital projects as required by O.C.G.A. 48-8-121.
+
+     Law Library Fund. Fund balance totals $6,753 which is restricted for the operation of the County’s
+     law library activity.
+
+NOTE 7 – CONTINGENT LIABILITIES
+
+     Amounts received or receivable from grantor agencies are subject to audit and adjustments by grantor
+     agencies, principally the federal government. Any disallowed claims, including amounts already
+     collected, may constitute a liability of the applicable funds. The amount, if any, of expenditures which
+     may be disallowed by the grantor cannot be determined at this time although the County expects such
+     amounts, if any, to be immaterial.
+
+     The County is presently involved in a number of matters involving pending litigation, overtly
+     threatened litigation, claims or assessments. While the County intends to defend these actions, the
+     ultimate outcome is uncertain at this time. The County’s management and legal counsel are of the
+     opinion that any unfavorable outcome would not materially affect the financial statements.
+                                                                                                           43
+                               DADE COUNTY, GEORGIA
+
+                           NOTES TO FINANCIAL STATEMENTS
+
+                                           JUNE 30, 2017
+
+
+NOTE 8 – RISK MANAGEMENT
+
+     Dade County, Georgia, is exposed to various risks of losses related to torts; theft of, damage to and
+     destruction of assets; errors and omissions; injuries to employees; and natural disasters. Significant
+     losses are covered by a public entity risk pool for all major programs. There have been no significant
+     reductions in coverage. Settlement amounts have not exceeded coverage for the current year or the
+     three prior years. All risk management activities are accounted for in the General Fund. Expenditures
+     and claims are recognized when it is probable that a loss has occurred and the amount of the loss can
+     be reasonably estimated. In determining claims, events that might create claims, but for which none
+     have been reported, are considered.
+
+     The County contracts with the Association County Commissioners of Georgia-Interlocal Risk
+     Management Agency (ACCG-IRMA) for combined automobile, crime, liability and property
+     coverage. As a public entity risk pool, ACCG-IRMA is obligated to Dade County, as well as
+     approximately sixty other Georgia County Members, to cover casualty and property losses as follows:
+
+        To establish and administer a risk management service;
+
+        To prevent or lessen the incidence and severity of casualty and property losses occurring in the
+         operation of county government; and
+
+        To defend and protect, in accordance with this contract and related coverage descriptions, any
+         Member of ACCG-IRMA against liability or losses stated in such documents. The activities of
+         ACCG-IRMA shall not constitute conduct of an insurance business.
+
+     As a Member of ACCG-IRMA, Dade County is obligated as follows:
+
+        To participate at all times in at least one Fund which is established by the Board of Trustees of
+         ACCG-IRMA;
+
+        To pay all contributions, assessments or other sums due to such times and in such amounts as shall
+         be established by the Board;
+
+        To select a person to serve as a Member representative;
+
+        To allow the Board and its agents reasonable access to all facilities of the Member and all records,
+         including but not limited to financial records, which related to the purposes of ACCG-IRMA;
+
+        To allow attorneys appointed by ACCG-IRMA to represent the Member in investigation,
+         settlement discussions and all levels of litigation arising out of any claim made against a Member
+         within the scope of loss protection furnished by the Fund or Funds established by ACCG-IRMA;
+
+        To assist and cooperate in the defense and settlement of claims against a Member;
+
+     (Continued)
+
+
+                                                                                                          44
+                                DADE COUNTY, GEORGIA
+
+                            NOTES TO FINANCIAL STATEMENTS
+
+                                            JUNE 30, 2017
+
+
+NOTE 8 – RISK MANAGEMENT (Continued)
+
+         To furnish full cooperation to ACCG-IRMA’s attorneys, claims adjusters, service companies and
+          any agent, employee, officer or independent contractor of ACCG-IRMA relating to the purposes
+          of ACCG-IRMA;
+
+         To follow all loss reduction and prevention procedures established by ACCG-IRMA;
+
+         To furnish ACCG-IRMA such budget, operating and underwriting information as may be
+          requested by the Board; and
+
+         To report as promptly as possible, and in accordance with any Coverage Descriptions issued, all
+          incidents which could result in ACCG-IRMA or any Fund established by ACCG-IRMA being
+          required to pay a claim or claims for loss or injuries to county property or injuries to persons or
+          property when such loss or injury is within the scope of the protection of a Fund or Funds in
+          which the Member participates.
+
+      Pursuant to Title 34, Chapter 9, Article 5 of the Official Code of Georgia Annotated, the County
+      became a Member of the Association County Commissioners of Georgia-Group Self Insurance
+      Workers’ Compensation Fund (ACCG-GSIWCF). The liability of the Fund to the employees of any
+      employer is specifically limited to such obligations as are imposed by applicable state laws against the
+      employer for workers’ compensation and/or employer’s liability. The Fund is to defend, in the name of
+      and on behalf of the Members, any suits or other proceedings which may at any time be instituted
+      against them on account of injuries or death with the preview of the Workers’ Compensation Law of
+      Georgia, or on the basis of employer’s liability, including suits or other proceedings alleging such
+      injuries and demanding compensation, therefore, although such suits, other proceedings, allegations or
+      demands be wholly groundless, false or fraudulent. The Fund is to pay all costs taxed against Members
+      in any legal proceeding defended by the Members, all interest accruing after entry of judgment, and all
+      expenses incurred for investigation, negotiation or defense.
+
+     Dade County’s responsibilities as a Member of the ACCG-GSIWCF are as follows:
+
+         To pay all contributions, assessments or other sums due to ACCG-GSIWCF at such times and in
+          such amounts as shall be established by the ACCG-GSIWCF. To select a person to serve as a
+          contact person and safety representative;
+
+         To allow ACCG-GSIWCF and its agents reasonable access to all facilities of the County and all
+          records, including, but not limited to financial records, which related to the purposes of ACCG-
+          GSIWCF;
+
+         To allow attorneys appointed by ACCG-GSIWCF to represent the County in investigation,
+          settlement discussions and all levels of litigation arising out of any claim made against the County
+          within the scope of loss prevention furnished by ACCG-GSIWCF;
+
+      (Continued)
+
+
+                                                                                                           45
+                               DADE COUNTY, GEORGIA
+
+                            NOTES TO FINANCIAL STATEMENTS
+
+                                           JUNE 30, 2017
+
+
+NOTE 8 – RISK MANAGEMENT (Continued)
+
+         To assist and cooperate in the defense and settlement of claims against the County;
+
+         To furnish full cooperation to ACCG-GSIWCF attorneys, claims adjusters, Service Company, and
+          any agent, employee, officer or independent contractor of ACCG-GSIWCF relating to the purpose
+          of ACCG-GSIWCF;
+
+       To follow all loss reduction and prevention procedures established by ACCG-GSIWCF. To
+        furnish to ACCG-GSIWCF such remuneration and underwriting information as may be requested;
+        and
+
+       To report as promptly as possible, all incidents which could result in ACCG-GSIWCF being
+        required to pay workers’ compensation on behalf of the County.
+
+NOTE 9 – IMPOSITION OF SPECIAL PURPOSE LOCAL OPTION SALES TAX
+
+     The County passed a special one percent (1%) retail sales and use tax on May 20, 2014, to be collected
+     within Dade County for the purpose of financing certain capital outlay projects. A maximum cost of
+     $18,500,000 for the projects are as follows: (i) Dade County road, street, and bridge purposes, which
+     purposes may include sidewalks, bicycle paths and capital equipment; acquiring, constructing, and
+     equipping a new court facility, including any necessary capital costs for the relocation of governmental
+     offices or services; public safety facilities and equipment including fire department, mountain rescue,
+     emergency 911, and other county emergency services; installation of new water lines and fire hydrants
+     by the Dade County Water and Sewer Authority; vehicles and equipment for the road department,
+     sheriff’s department, recreation department, and the extension agency; adding to, remodeling and
+     renovating county facilities and acquiring any property, both real and personal, and equipment
+     necessary including the transfer station, county jail, recreation facilities, animal control, the old
+     courthouse, a community building at Davis, a walking track at New Home; and, purchasing new
+     books, computers and other technology for the Dade County Library, (ii) for the Dade County
+     Industrial Development Authority, acquisition of land and construction of related infrastructure for
+     future industrial development, and (iii) for the City of Trenton, public safety facilities, vehicles and
+     equipment for police and fire departments; equipment and renovation of facilities for waste water
+     treatment and utilities; road, street, and bridge purposes, which purposes may include sidewalks,
+     bicycle paths and capital equipment; new construction, renovations and equipment for parks and
+     recreation; city animal control facilities and renovations and equipment for city hall and city
+     administration. The tax began on July 1, 2015, and is to remain in effect for twenty-four (24) calendar
+     quarters or until the $18,500,000 is exceeded, whichever occurs first.
+
+
+
+
+                                                                                                          46
+                               DADE COUNTY, GEORGIA
+
+                            NOTES TO FINANCIAL STATEMENTS
+
+                                            JUNE 30, 2017
+
+
+NOTE 10 – JOINT VENTURE
+
+     Under Georgia law, the County, in conjunction with other cities and counties in the ten-county
+     northwest Georgia area, is a member of the Northwest Georgia Regional Commission and is required
+     to pay annual dues thereto. During its year ended June 30, 2017, the County paid $14,026 in such
+     dues. Membership in a Regional Commission is required by the Official Code of Georgia Annotated
+     (O.C.G.A.) Section 50-8-34 which provides for the organizational structure of the Regional
+     Commission in Georgia. The Regional Commission board membership includes the chief elected
+     official of each county and municipality in the area. O.C.G.A. 50-8-39.1 provides that member
+     governments are liable for any debts or obligations of a RDC. Separate financial statements may be
+     obtained from: Coosa Valley Regional Development Authority, P.O. Box 1793, Rome, GA 30162-
+     1793.
+
+NOTE 11 – OPERATING LEASE
+
+     The County leases a portion of its administration building to the State of Georgia’s Department of
+     Family and Children’s Services under a cancelable operating lease that expired in 2017. In addition, a
+     ratable portion of shared expenses, such as utilities, are billed to the State by the County and included
+     in the amounts reported as rental income to the County.
+
+     Rental revenue received for the year ended June 30, 2017, was $131,940.
+
+NOTE 12 – INTERFUND TRANSFERS
+
+     The County transfers resources from the General Fund to subsidize the cost of operations for the E-
+     911 Emergency Fund.
+
+            Transfers in                     Transfers out
+         Primary Government               Primary Government                       Amount
+         E-911 Fund                           General Fund                     $    536,024
+         General Fund                        Capital Projects                  $     29,750
+
+NOTE 13 – INTERFUND RECEIVABLES AND PAYABLES
+
+     During the course of normal operations, the County has numerous transactions between funds.
+     Generally, outstanding balances between funds reported as “due to/from other funds” include
+     outstanding charges by one fund to another for services or goods, or other miscellaneous
+     receivables/payables between funds. Interfund receivables/payables are transactions reimbursing a
+     fund for expenditures made for the benefit of another fund. Such transactions are recorded as an
+     interfund receivable in the disbursing fund. On the governmental funds balance sheet, receivables and
+     payables resulting from short-term interfund loans are classified as “interfund loan
+     receivables/payables.” These amounts are eliminated on the statement of net position. As June 30,
+     2017, the County had no outstanding interfund balances.
+
+
+
+
+                                                                                                           47
+                               DADE COUNTY, GEORGIA
+
+                            NOTES TO FINANCIAL STATEMENTS
+
+                                            JUNE 30, 2017
+
+
+NOTE 14 – SUBSEQUENT EVENTS
+
+     Management has evaluated events and transactions subsequent to the balance sheet date through the
+     date of the auditor’s report (the date the financial statements were available to be issued) for potential
+     recognition or disclosure in the financial statements. Management has not identified any items
+     requiring recognition or disclosure.
+
+
+
+
+                                                                                                            48
+                        DADE COUNTY, GEORGIA
+
+                    SCHEDULE OF PROPERTY TAX RATES
+
+               EACH OF THE LAST FIVE YEARS (UNAUDITED)
+
+                 FOR CURRENT YEAR ENDED JUNE 30, 2017
+                  AND FOUR PRIOR YEARS ENDED JUNE 30
+
+
+                                                    Dade
+                                                   County
+                               State of    Dade    School
+Tax Year   Tax Status          Georgia    County   Board     Total
+
+ 2017      Unincorporated      $ .00      $ 8.48   $ 15.51   $ 23.99
+           Incorporated          .00       10.83     15.51     26.34
+
+ 2016      Unincorporated         .00       8.39     15.51    23.90
+           Incorporated           .00      10.67     15.51    26.18
+
+ 2015      Unincorporated         .05       8.23     15.08    23.36
+           Incorporated           .05      10.32     15.08    25.45
+
+ 2014      Unincorporated         .10       8.18     15.13    23.41
+           Incorporated           .10      10.09     15.13    25.32
+
+ 2013      Unincorporated         .15       6.44     15.17    21.76
+           Incorporated           .15       8.28     15.17    23.60
+
+
+
+
+                                                                       49
+                                 DADE COUNTY, GEORGIA
+
+                   SCHEDULE OF CAPITAL PROJECTS CONSTRUCTED
+                   WITH SPECIAL PURPOSE LOCAL OPTION SALES TAX
+
+                                    YEAR ENDED JUNE 30, 2017
+
+
+2015 Referendum
+                                             Original          Revised                            Current
+                                            Estimated         Estimated        Prior Year         Period
+Project                                       Costs             Costs         Expenditures      Expenditures
+County                                    $ 18,500,000      $ 18,500,000
+ Parks and recreation                                                         $      40,679    $      59,883
+ County projects - other                                                            296,455          263,802
+ Roads and bridges                                                                  613,705          269,647
+ Fire truck                                                                          65,000            7,500
+ Public works                                                                         2,292                -
+ Sheriff's department                                                               109,854          244,853
+ Library                                             -                 -              1,518                -
+                                          $ 18,500,000      $ 18,500,000          1,129,503          845,685
+Reconciling Items
+ Debt Service
+   Principal                                                                      1,406,875          514,689
+   Interest                                                                         108,904           63,347
+ SPLOST agreements with related governments*                                        312,748                -
+Total Expenditures Per Financial Statement
+ Including Transfers Out                                                      $   2,958,030    $   1,423,721
+
+* Dade County agreed to finance the City of Trenton and Industrial Development Authority's portion of the 2015
+Referendum via the Series 2013 General Obligation Bonds. The agreement stipulated that the County would retain
+future SPLOST proceeds and relieve the debt. The expenditures to the related organizations are included in
+current year expenditures but reconciled to current year expenditures.
+
+
+
+
+                                                                                                               50
+   Total        Completion
+Expenditures    Percentage
+                       11%
+$     100,562
+      560,257
+      883,352
+       72,500
+        2,292
+      354,707
+        1,518
+    1,975,188
+
+
+
+    1,921,564
+      172,251
+      312,748
+
+$   4,381,751
+
+
+
+
+                             51
+                INDEPENDENT AUDITOR’S REPORT ON STATE OF GEORGIA
+                          GRANT CERTIFICATION FORMS
+
+
+
+
+To the Board of Commissioners
+Dade County, Georgia
+Trenton, Georgia
+
+We have examined management’s assertion included in the accompanying State of Georgia Grant Certification
+Form about Dade County, Georgia’s compliance during the year ended June 30, 2017, with requirements to
+use grant proceeds solely for the purpose for which the grant was made for the following grant awards:
+
+        Lookout Mountain Community Services Board – Transportation Grant – FY 2017
+        Lookout Mountain Community Services Board – Transportation Grant – FY 2016
+
+Management is responsible for Dade County, Georgia’s compliance with this requirement. Our responsibility is
+to express an opinion on management’s assertion about Dade County, Georgia’s compliance based on our
+examination.
+
+Our examination was made in accordance with attestation standards established by the American Institute of
+Certified Public Accountants and, accordingly, included examining, on a test basis, evidence about Dade
+County, Georgia’s compliance with this requirement and performing such other procedure as we considered
+necessary in the circumstances. We believe that our examination provides a reasonable basis for our opinion.
+Our examination does not provide a legal determination on Dade County, Georgia’s compliance with the
+specified requirement.
+
+In our opinion, management’s assertion that Dade County, Georgia, complied with the aforementioned
+requirement for the year ended June 30, 2017, is fairly stated, in all material respects.
+
+This report is intended solely for the information and use of the Georgia Department of Audits and Accounts
+and the State grantor agency identified on the Grant Certification Form and is not intended to be and should
+not be used by anyone other than the specified parties.
+
+Chattanooga, Tennessee
+December 15, 2017
+
+
+
+
+                  1200 Market Street, Chattanooga, TN 37402 | T 423.756.7771 | F 423.265.8125
+
+                          AN INDEPENDENT MEMBER OF THE BDO ALLIANCE USA
+                                                                                                         52
+                       State of Georgia Grant Certification Form
+                   Local Government Recipient (with no subrecipient)
+
+
+A Local Government                              Dade County, Georgia
+
+B State Awarding Agency                         Lookout Mountain Community Services Board
+
+C Grant Identification Number                   FY 2016
+
+D Grant Title                                   Transportation Grant
+
+E Grant Award Date                              July 1, 2015
+
+F Grant Amount                                  $30,000.00
+
+                                                       COLUMN 1                       COLUMN 2
+                                                   Current Year Activity        Cumulative Grant Activity
+
+                                                     For the Year Ended:         Through the Year Ended:
+                                                        June 30, 2017                 June 30, 2017
+
+
+  Balance - Prior Year
+G (Cash or Accrued or Deferred Revenue)                                 $0.00
+
+
+
+H Grant Receipts or Revenue Recognized                             $17,458.00                     $30,000.00
+
+   Grant Disbursements or Expenditures
+ I EXCLUDING AUDIT FEES                                            $17,458.00                     $30,000.00
+
+   Disbursements or Expenditures for Audit
+ J Fees                                                                 $0.00                           $0.00
+
+  Balance - Current Year
+  (Cash or Accrued or Deferred Revenue)
+  [Line H (col 1 only) + Line I - Line J -
+K Line K]                                                               $0.00                           $0.00
+
+                               Certification of Local Government Officials
+
+I have reviewed the information presented above and certify that it is accurate and correct. I further certify
+that the proceeds of the grant award identified above were used solely for the express purpose or purposes
+for which the grant was made.
+
+Signature of Chief Elected Official _________________________            Date: December 15, 2017
+
+Signature of Chief Financial Officer_________________________            Date: December 15, 2017
+                                                                                                            53
+                       State of Georgia Grant Certification Form
+                   Local Government Recipient (with no subrecipient)
+
+
+A Local Government                              Dade County, Georgia
+
+B State Awarding Agency                         Lookout Mountain Community Services Board
+
+C Grant Identification Number                   FY 2017
+
+D Grant Title                                   Transportation Grant
+
+E Grant Award Date                              July 1, 2016
+
+F Grant Amount                                  $38,658.00
+
+                                                       COLUMN 1                       COLUMN 2
+                                                   Current Year Activity        Cumulative Grant Activity
+
+                                                     For the Year Ended:         Through the Year Ended:
+                                                        June 30, 2017                 June 30, 2017
+
+
+  Balance - Prior Year
+G (Cash or Accrued or Deferred Revenue)                                 $0.00
+
+
+
+H Grant Receipts or Revenue Recognized                             $21,200.00                     $21,200.00
+
+   Grant Disbursements or Expenditures
+ I EXCLUDING AUDIT FEES                                            $21,200.00                     $21,200.00
+
+   Disbursements or Expenditures for Audit
+ J Fees                                                                 $0.00                           $0.00
+
+  Balance - Current Year
+  (Cash or Accrued or Deferred Revenue)
+  [Line H (col 1 only) + Line I - Line J -
+K Line K]                                                               $0.00                           $0.00
+
+                               Certification of Local Government Officials
+
+I have reviewed the information presented above and certify that it is accurate and correct. I further certify
+that the proceeds of the grant award identified above were used solely for the express purpose or purposes
+for which the grant was made.
+
+Signature of Chief Elected Official _________________________            Date: December 15, 2017
+
+Signature of Chief Financial Officer_________________________            Date: December 15, 2017
+                                                                                                             54
+                                       DADE COUNTY, GEORGIA
+                      SCHEDULE OF EXPENDITURES OF FEDERAL AWARDS
+
+                                          YEAR ENDED JUNE 30, 2017
+
+
+                                                                Federal
+                                                                 CFDA        Contract
+        Federal Grantor/Pass-Through/Program Title              Number       Number         Expenditures
+
+U.S. DEPARTMENT OF AGRICULTURE
+ Limestone Valley Resource Conservation & Development
+   Rural Energy Grant                                            10.868        N/A          $     15,000
+
+ Passed Through Georgia Association of Conservation Districts
+  Natural Resources Conservation Service                         10.912   GACDS-02-16-002         16,760
+
+Total U.S. Department of Agriculture                                                              31,760
+
+U.S. DEPARTMENT OF TRANSPORTATION
+ Passed Through Georgia Department of Transportation
+   Section 5311 Rural Public Transportation                      20.509   GA-2016-006-00         127,675
+
+Total U.S. Department of Transportation                                                          127,675
+
+U.S. DEPARTMENT OF HOMELAND SECURITY
+ FEDERAL EMERGENCY MANAGEMENT AGENCY
+   Passed Through Georgia Emergency Management Agency
+     Generators                                                  97.036   HMGP-4165-0031        1,380,700
+     Hazard Mitigation Project                                   97.039   HMGP-4165-0030           48,305
+
+Total U.S. Department of Homeland Security                                                      1,429,005
+
+TOTAL EXPENDITURES OF FEDERAL AWARDS                                                        $   1,588,440
+
+
+
+
+                                                                                                            55
+                                  DADE COUNTY, GEORGIA
+          NOTES TO THE SCHEDULE OF EXPENDITURES OF FEDERAL AWARDS
+
+                                           JUNE 30, 2017
+
+
+Note 1.   Basis of Presentation
+
+          The accompanying schedule of expenditures of federal awards includes the federal grant
+          activity of Dade County, Georgia and is presented on the accrual basis of accounting. The
+          information in this schedule is presented in accordance with the requirements of the Uniform
+          Guidance. Therefore, some amounts presented in this schedule may differ from amounts
+          presented in, or used in the preparation of, the basic financial statements.
+
+Note 2.   Indirect Cost Rate
+
+          Dade County, Georgia has elected not to use the 10-percent de minimis indirect cost rate
+          allowed under the Uniform Guidance.
+
+
+
+
+                                                                                                   56
+    INDEPENDENT AUDITOR’S REPORT ON INTERNAL CONTROL OVER FINANCIAL
+    REPORTING AND ON COMPLIANCE AND OTHER MATTERS BASED ON AN AUDIT
+           OF FINANCIAL STATEMENTS PERFORMED IN ACCORDANCE
+                  WITH GOVERNMENT AUDITING STANDARDS
+
+
+
+
+To the Board of Commissioners
+Dade County, Georgia
+Trenton, Georgia
+
+We have audited, in accordance with auditing standards generally accepted in the United Stated of America
+and the standards applicable to financial audits contained in Government Auditing Standards issued by the
+Comptroller General of the United States, the financial statements of the governmental activities, the
+discretely-presented component units, each major fund, and the aggregate remaining fund information of Dade
+County, Georgia, as of and for the year ended June 30, 2017, and the related notes to the financial statements,
+which collectively comprise Dade County, Georgia’s basic financial statements, and have issued our report
+thereon dated December 15, 2017. Our report includes a reference to other auditors who audited the financial
+statements of the Dade County Health Department (a component unit), as described in our report on the
+County’s financial statements. This report does not include the results of the other auditors testing of internal
+control over financial reporting or compliance and other matters that are reported on separately by those
+auditors.
+
+Internal Control over Financial Reporting
+
+In planning and performing our audit of the financial statements, we considered Dade County, Georgia’s
+internal control over financial reporting (internal control) to determine the audit procedures that are appropriate
+in the circumstances for the purpose of expressing our opinions on the financial statements, but not for the
+purpose of expressing an opinion on the effectiveness of the County’s internal control. Accordingly, we do not
+express an opinion on the effectiveness of the County’s internal control.
+
+A deficiency in internal control exists when the design or operation of a control does not allow management or
+employees, in the normal course of performing their assigned functions, to prevent, or detect and correct,
+misstatements on a timely basis. A material weakness is a deficiency, or a combination of deficiencies, in
+internal control, such that there is a reasonable possibility that a material misstatement of the entity’s financial
+statements will not be prevented, or detected and corrected on a timely basis. A significant deficiency is a
+deficiency, or a combination of deficiencies, in internal control that is less severe than a material weakness, yet
+important enough to merit attention by those charged with governance.
+
+Our consideration of internal control over financial reporting was for the limited purpose described in the first
+paragraph of this section and was not designed to identify all deficiencies in internal control over financial
+reporting that might be material weaknesses or significant deficiencies. Given these limitations, during our
+audit we did not identify any deficiencies in internal control over financial reporting that we consider to be
+material weaknesses. However, material weaknesses may exist that have not been identified.
+                1200 Market Street, Chattanooga, TN 37402 | T 423.756.7771 | F 423.265.8125
+
+                        AN INDEPENDENT MEMBER OF THE BDO ALLIANCE USA
+                                                                                                                 57
+Compliance and Other Matters
+
+As part of obtaining reasonable assurance about whether Dade County, Georgia’s financial statements are free
+from material misstatement, we performed tests of its compliance with certain provisions of laws, regulations,
+contracts and grant agreements, noncompliance with which could have a direct and material effect on the
+determination of financial statement amounts. However, providing an opinion on compliance with those
+provisions was not an objective of our audit, and accordingly, we do not express such an opinion. The results
+of our tests disclosed no instance of noncompliance or other matters that are required to be reported under
+Government Auditing Standards.
+
+Purpose of this Report
+
+The purpose of this report is solely to describe the scope of our testing of internal control and compliance and
+the results of that testing, and not to provide an opinion on the effectiveness of the entity’s internal control or
+on compliance. This report is an integral part of an audit performed in accordance with Government Auditing
+Standards in considering the entity’s internal control and compliance. Accordingly, this communication is not
+suitable for any other purpose.
+
+Chattanooga, Tennessee
+December 15, 2017
+
+
+
+
+                                                                                                                58
+            INDEPENDENT AUDITOR’S REPORT ON COMPLIANCE FOR EACH
+                         MAJOR FEDERAL PROGRAM AND
+                REPORT ON INTERNAL CONTROL OVER COMPLIANCE
+                  IN ACCORDANCE WITH THE UNIFORM GUIDANCE
+
+
+
+To the Board of Commissioners
+Dade County, Georgia
+Trenton, Georgia
+
+Report on Compliance for Each Major Federal Program
+
+We have audited the Dade County, Georgia’s compliance with the types of compliance requirements
+described in the U.S. Office of Management and Budget (OMB) Compliance Supplement that could have a
+direct and material effect on the County’s major federal program for the year ended June 30, 2017. Dade
+County, Georgia’s major federal program is identified in the summary of auditor’s results section of the
+accompanying Schedule of Findings and Questioned Costs. The County’s basic financial statements include
+the operations of the Dade County Health Department which expended federal awards which are not
+included in the accompanying schedule of expenditures of federal awards during the year ended June 30,
+2017. Our compliance audit, described below, did not include the operations of this entity because the
+entity engaged another auditor to perform audits in accordance with the Uniform Guidance.
+
+Management’s Responsibility
+
+Management is responsible for compliance with the requirements of federal statutes, regulations, and the
+terms and conditions of its federal awards applicable to its federal programs.
+
+Auditor’s Responsibility
+
+Our responsibility is to express an opinion on Dade County’s major federal program based on our audit of
+the types of compliance requirements referred to above.
+
+We conducted our audit of compliance in accordance with auditing standards generally accepted in the
+United States of America; the standards applicable to financial audits contained in Government Auditing
+Standards, issued by the Comptroller General of the United States; and the audit requirements of Title 2
+U.S. Code of Federal Regulations (CFR) Part 200, Uniform Administrative Requirements, Cost Principles,
+and Audit Requirements for Federal Awards (Uniform Guidance). Those standards and the Uniform
+Guidance require that we plan and perform the audit to obtain reasonable assurance about whether
+noncompliance with the types of compliance requirements referred to above that could have a direct and
+material effect on a major federal program occurred. An audit includes examining, on a test basis, evidence
+about the City’s compliance with those requirements and performing such other procedures as we
+considered necessary in the circumstances.
+
+We believe that our audit provides a reasonable basis for our opinion on compliance for the major federal
+program. However, our audit does not provide a legal determination of the County’s compliance.
+            1200 Market Street, Chattanooga, TN 37402 | T 423.756.7771 | F 423.265.8125
+                                                                                                        59
+                    AN INDEPENDENT MEMBER OF THE BDO ALLIANCE USA
+Opinion on Compliance for Each Major Federal Program
+
+In our opinion, Dade County, Georgia complied, in all material respects, with the types of compliance
+requirements referred to above that could have a direct and material effect on its major federal program for the
+year ended June 30, 2017.
+
+Report on Internal Control over Compliance
+
+Management of Dade County, Georgia is responsible for establishing and maintaining effective internal control
+over compliance with the types of compliance requirements referred to above. In planning and performing our
+audit, we considered the County’s internal control over compliance with the requirements that could have a
+direct and material effect on a major federal program to determine the auditing procedures that are appropriate
+in the circumstances for the purpose of expressing our opinion on compliance for each major program and to
+test and report on internal control over compliance in accordance with the Uniform Guidance, but not for the
+purpose of expressing an opinion on the effectiveness of internal control over compliance. Accordingly, we do
+not express an opinion on the effectiveness of the County’s internal control over compliance.
+
+A deficiency in internal control over compliance exists when the design or operation of a control over
+compliance does not allow management or employees, in the normal course of performing their assigned
+functions, to prevent, or detect and correct noncompliance with a type of compliance requirement of a federal
+program on a timely basis. A material weakness in internal control over compliance is a deficiency, or
+combination of deficiencies, in internal control over compliance, such that there is a reasonable possibility that
+material noncompliance with a type of compliance requirement of a federal program will not be prevented, or
+detected and corrected, on a timely basis. A significant deficiency in internal control over compliance is a
+deficiency, or a combination of deficiencies, in internal control over compliance with a type of compliance
+requirement of a federal program that is less severe than a material weakness in internal control over
+compliance, yet important enough to merit attention by those charged with governance.
+
+Our consideration of internal control over compliance was for the limited purpose described in the first
+paragraph of this section and was not designed to identify all deficiencies in internal control over compliance
+that might be significant deficiencies or material weaknesses and therefore, significant deficiencies or material
+weaknesses may exist that were not identified.
+
+This purpose of this report on internal control over compliance is solely to describe the scope of our testing of
+internal control over compliance and the results of that testing based on the requirements of the Uniform
+Guidance. Accordingly, this report is not suitable for any other purpose.
+
+Chattanooga, Tennessee
+December 15, 2017
+
+
+
+
+                                                                                                               60
+                                   DADE COUNTY, GEORGIA
+
+                     SCHEDULE OF FINDINGS AND QUESTIONED COSTS
+
+                                     YEAR ENDED JUNE 30, 2017
+
+
+SECTION 1 – SUMMARY OF AUDITOR’S RESULTS
+
+Financial Statements
+
+Type of auditor’s report issued:                           Unmodified
+
+Internal control over financial reporting:
+
+   Material weaknesses identified:                        ___yes          x no
+
+   Significant deficiencies identified that are not
+    considered to be material weaknesses?                     yes          x none reported
+
+Noncompliance material to financial statements noted?      __yes           x no
+
+Federal Awards
+
+Internal control over major programs:
+
+   Material weaknesses identified:                        ___yes          x no
+
+   Significant deficiencies identified that are not
+    considered to be material weaknesses?                     yes          x none reported
+
+Type of auditor’s report issued on compliance for
+ major programs:                                           Unmodified
+
+Any audit findings disclosed under the Uniform
+ Guidance?                                                 ____yes         x no
+
+Identification of major program:
+
+        CFDA Numbers                         Name of Federal Program or Cluster
+
+                                             U.S. Department of Homeland Security
+            97.036                            Federal Emergency Management Agency – Generators
+
+
+
+
+                                                                                                 61
+                                DADE COUNTY, GEORGIA
+                    SCHEDULE OF FINDINGS AND QUESTIONED COSTS
+
+                                   YEAR ENDED JUNE 30, 2017
+
+
+Dollar threshold used to distinguish between Type A
+ and Type B programs:                                         $750,000
+
+Auditee qualified as low-risk auditee?                           yes     x no
+
+SECTION II – FINANCIAL STATEMENT FINDINGS
+
+None reported
+
+
+SECTION III – FEDERAL AWARD FINDINGS AND QUESTIONED COSTS
+
+None reported
+
+
+
+
+                                                                                62
+                  DADE COUNTY, GEORGIA
+                SCHEDULE OF PRIOR AUDIT FINDINGS
+
+                    YEAR ENDED JUNE 30, 2016
+
+
+None reported
+
+
+
+
+                                                   63
+

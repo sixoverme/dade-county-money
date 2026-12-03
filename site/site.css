@@ -1,0 +1,270 @@
+/* IDA page. Builds on styles.css. */
+
+.s-general { background: var(--series-1); }
+.s-construction { background: var(--series-2); }
+.s-grant { background: var(--series-3); }
+.s-in { background: var(--series-1); }
+.s-out { background: var(--series-2); }
+
+.segmented {
+  display: inline-flex;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--axis);
+  border-radius: 8px;
+  background: var(--surface-1);
+}
+
+.segmented button {
+  min-height: 32px;
+  padding: 4px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.segmented button:hover { color: var(--text-primary); }
+
+.segmented button[aria-pressed="true"] {
+  background: var(--surface-2);
+  color: var(--text-primary);
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px var(--grid);
+}
+
+/* Cash chart */
+
+.chart g.col { pointer-events: none; }
+.chart g.col.dim { opacity: 0.3; }
+.chart .col-hit { cursor: pointer; }
+.chart g.col.picked path { filter: brightness(1.15); }
+.chart .year-mark { font-weight: 600; }
+
+/* Flows */
+
+.flows {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 12px;
+}
+
+.flows .card { padding: 4px 16px 8px; }
+.flows h3 { margin: 12px 0 4px; }
+
+table.flow td { padding: 8px 6px; }
+table.flow td:first-child { padding-left: 0; }
+table.flow .f-name { width: 100%; }
+table.flow tr.picked td { background: var(--surface-2); }
+table.flow button.expand { font-weight: 500; }
+table.flow tr.picked button.expand { font-weight: 650; }
+
+.flow-bar { height: 8px; margin-top: 5px; }
+.flow-bar span { display: block; height: 100%; min-width: 2px; border-radius: 0 4px 4px 0; }
+
+tfoot td { border-top: 1px solid var(--axis); border-bottom: 0; }
+
+/* Lines */
+
+.lines-table tbody tr.row { cursor: pointer; }
+.lines-table tbody tr.row:hover td { background: var(--surface-2); }
+.lines-table .l-who { font-weight: 560; }
+.lines-table .l-what { color: var(--text-secondary); max-width: 34ch; }
+.lines-table .l-month { white-space: nowrap; }
+.lines-table .chevron {
+  display: inline-block;
+  width: 0.8em;
+  color: var(--text-muted);
+  transition: transform 120ms ease;
+}
+.lines-table tr[aria-expanded="true"] .chevron { transform: rotate(90deg); }
+.note-dot { color: var(--series-2); margin-left: 6px; font-weight: 700; }
+
+.record dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 6px 14px;
+  margin: 0;
+  font-size: 14px;
+}
+
+.record dt { color: var(--text-secondary); }
+.record dd { margin: 0; overflow-wrap: anywhere; }
+.line-note { margin: 0 0 12px; max-width: 75ch; font-size: 14px; }
+
+.about details summary { cursor: pointer; }
+
+@media (max-width: 640px) {
+  .flows { grid-template-columns: 1fr; }
+
+  .lines-table, .lines-table > tbody { display: block; }
+  .lines-table > thead {
+    position: absolute;
+    width: 1px; height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .lines-table tr.row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "who amt"
+      "what what"
+      "month cat";
+    gap: 2px 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--grid);
+  }
+
+  .lines-table tr.row td { display: block; padding: 0; border: 0; background: none; }
+  .l-who { grid-area: who; }
+  .l-in, .l-out { grid-area: amt; }
+  .l-in:empty, .l-out:empty { display: none !important; }
+  .l-in::before { content: "In "; color: var(--text-muted); font-size: 13px; font-weight: 400; }
+  .l-out::before { content: "Out "; color: var(--text-muted); font-size: 13px; font-weight: 400; }
+  .l-what { grid-area: what; }
+  .l-month { grid-area: month; font-size: 13px; color: var(--text-secondary); }
+  .l-month div { display: inline; }
+  .l-month div::before { content: " · "; }
+  .l-cat { grid-area: cat; justify-self: end; text-align: right; }
+
+  .lines-table tr.record { display: block; border-bottom: 1px solid var(--grid); }
+  .record td { display: block; padding: 14px 12px; }
+  .record dl { grid-template-columns: max-content minmax(0, 1fr); }
+}
+
+/* SPLOST */
+
+.round-pick { margin: 0 0 18px; }
+.s-spent { background: var(--series-1); }
+.s-over { background: var(--series-2); }
+.s-before { background: var(--axis); }
+.s-estimate { background: transparent; box-shadow: inset 0 0 0 1.5px var(--text-muted); }
+
+.projects .bar-col { width: 34%; min-width: 180px; }
+.projects .p-name { font-weight: 560; }
+.projects .chevron, .budget .chevron {
+  display: inline-block;
+  width: 0.8em;
+  color: var(--text-muted);
+  transition: transform 120ms ease;
+}
+.projects tr[aria-expanded="true"] .chevron, .budget tr[aria-expanded="true"] .chevron { transform: rotate(90deg); }
+.projects tbody tr.row { cursor: pointer; }
+.projects tbody tr.row:hover td { background: var(--surface-2); }
+.over-text { color: var(--text-primary); font-weight: 600; }
+
+.est-bar { position: relative; height: 14px; margin-top: 4px; }
+.est-bar span { position: absolute; top: 0; height: 100%; }
+.est-bar .fill { left: 0; background: var(--series-1); border-radius: 3px 0 0 3px; min-width: 2px; }
+.est-bar .over { background: var(--series-2); border-radius: 0 3px 3px 0; }
+.est-bar .est { left: 0; box-shadow: inset 0 0 0 1.5px var(--text-muted); border-radius: 3px; z-index: 1; pointer-events: none; }
+
+table.mini { width: auto; min-width: 240px; font-size: 13px; }
+table.mini td, table.mini th { padding: 5px 10px 5px 0; }
+
+.notes { padding-left: 18px; max-width: 80ch; color: var(--text-secondary); }
+.notes li { margin-bottom: 8px; }
+
+@media (max-width: 640px) {
+  .projects, .projects > tbody { display: block; }
+  .projects > thead {
+    position: absolute;
+    width: 1px; height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .projects tr.row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas: "name spent" "bar bar" "orig rev";
+    gap: 4px 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--grid);
+  }
+  .projects tr.row td { display: block; padding: 0; border: 0; background: none; }
+  .p-name { grid-area: name; }
+  .p-spent { grid-area: spent; }
+  .p-bar { grid-area: bar; width: auto !important; min-width: 0 !important; }
+  .p-orig { grid-area: orig; text-align: left; font-size: 13px; color: var(--text-secondary); }
+  .p-rev { grid-area: rev; font-size: 13px; color: var(--text-secondary); }
+  .p-orig::before { content: "Estimate "; color: var(--text-muted); }
+  .p-rev:not(:empty)::before { content: "Nov 2025 "; color: var(--text-muted); }
+  .projects tfoot { display: block; }
+  .projects tfoot tr { display: flex; justify-content: space-between; padding: 10px 0; }
+  .projects tfoot td { display: block; padding: 0; border: 0; }
+  .projects tr.record { display: block; }
+}
+
+/* County budget */
+
+.s-budget { background: var(--text-primary); height: 3px !important; border-radius: 1px; }
+.s-budget-line { background: transparent; height: 0 !important; border-top: 2px solid var(--text-primary); border-radius: 0; }
+.chart g.col.picked path { filter: none; }
+.budget .fn-row td { background: var(--surface-2); font-weight: 650; border-bottom: 1px solid var(--axis); }
+.budget .d-name { font-weight: 500; }
+.budget tbody tr.row { cursor: pointer; }
+.budget tbody tr.row:hover td { background: var(--surface-2); }
+.budget .d-spark { width: 110px; }
+.spark { display: block; }
+.federal td .small { margin-top: 2px; }
+.federal .picked-col { background: var(--surface-2); }
+
+@media (max-width: 640px) {
+  .budget, .budget > tbody { display: block; }
+  .budget > thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .budget tr.fn-row { display: flex; justify-content: space-between; padding: 0; }
+  .budget tr.fn-row td { display: block; border: 0; padding: 8px 6px; }
+  .budget tr.fn-row td:empty { display: none; }
+  .budget tr.row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas: "name spent" "spark change" "spark budget";
+    gap: 2px 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--grid);
+  }
+  .budget tr.row td { display: block; padding: 0; border: 0; background: none; }
+  .d-name { grid-area: name; }
+  .d-spent { grid-area: spent; }
+  .d-spark { grid-area: spark; }
+  .d-change { grid-area: change; font-size: 13px; }
+  .d-change::after { content: " since FY12"; color: var(--text-muted); }
+  .d-budget { grid-area: budget; color: var(--text-secondary); }
+  .budget tfoot { display: block; }
+  .budget tfoot tr { display: flex; justify-content: space-between; padding: 10px 0; }
+  .budget tfoot td { display: block; padding: 0; border: 0; }
+  .budget tfoot td:empty { display: none; }
+  .budget tr.record { display: block; }
+  .card:has(.federal) { overflow-x: auto; }
+}
+
+.filters.static { position: static; border-bottom: 0; padding-bottom: 8px; margin-bottom: 12px; }
+
+/* Overview */
+
+.hub {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 14px;
+}
+
+.hub a.hub-card {
+  display: block;
+  padding: 18px 20px;
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.hub a.hub-card:hover { border-color: var(--axis); background: var(--surface-2); }
+.hub .hub-label { font-size: 13px; color: var(--text-secondary); }
+.hub .hub-value { font-size: 30px; font-weight: 650; margin: 4px 0 6px; }
+.hub .hub-text { color: var(--text-secondary); font-size: 14px; }
+.hub .hub-go { margin-top: 12px; color: var(--link); font-size: 14px; font-weight: 600; }

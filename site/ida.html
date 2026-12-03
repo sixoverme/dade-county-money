@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dade County IDA: Where the Money Goes</title>
+  <meta name="description" content="Every dollar in and out of the Dade County Industrial Development Authority's bank accounts, month by month, from the financial sheets it posts on the county website.">
+
+  <!-- Link previews. Set og:url and og:image to the real domain when the page goes live. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dade County IDA: Where the Money Goes">
+  <meta property="og:description" content="Every dollar in and out of the Dade County Industrial Development Authority's bank accounts, month by month, from its own financial sheets.">
+  <meta property="og:image" content="og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <div class="page viz-root">
+
+    <div class="topbar">
+      <p class="eyebrow" id="jurisdiction"></p>
+      <div class="theme-toggle" role="group" aria-label="Color theme">
+        <button type="button" data-set-theme="light" aria-pressed="false">
+          <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <circle cx="8" cy="8" r="3"/>
+            <path d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3 3l1 1M12 12l1 1M3 13l1-1M12 4l1-1"/>
+          </svg>
+          Light
+        </button>
+        <button type="button" data-set-theme="dark" aria-pressed="false">
+          <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+            <path d="M13.5 9.5A5.5 5.5 0 0 1 6.5 2.5a5.5 5.5 0 1 0 7 7z"/>
+          </svg>
+          Dark
+        </button>
+      </div>
+    </div>
+
+    <nav class="sitenav" aria-label="Pages">
+      <a href="./">Overview</a>
+      <a href="budget.html">County budget</a>
+      <a href="splost.html">SPLOST</a>
+      <a href="ida.html" aria-current="page">IDA</a>
+    </nav>
+
+    <p class="notice" id="notice" hidden></p>
+
+    <header class="masthead">
+      <h1 id="title"></h1>
+      <p class="lede" id="lede"></p>
+    </header>
+
+    <form class="filters" id="filters" aria-label="Filters">
+      <label>Period
+        <select id="f-period"></select>
+      </label>
+      <label>Account
+        <select id="f-account"></select>
+      </label>
+      <label class="grow">Find a payer or payee
+        <input id="f-search" type="search" placeholder="Name or description">
+      </label>
+    </form>
+
+    <section aria-labelledby="h-summary">
+      <h2 id="h-summary" class="visually-hidden">Summary</h2>
+      <div class="tiles" id="tiles"></div>
+    </section>
+
+    <section aria-labelledby="h-cash">
+      <div class="section-head">
+        <div>
+          <h2 id="h-cash">Cash in the bank</h2>
+          <p class="hint">Balance at the end of each month. Select a month to see its lines.</p>
+        </div>
+        <button type="button" class="link" id="cash-toggle" aria-pressed="false">Show as table</button>
+      </div>
+      <div class="card">
+        <div class="chart" id="cash-chart"></div>
+        <table class="cash-table" id="cash-table" hidden></table>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-flows">
+      <div class="section-head">
+        <div>
+          <h2 id="h-flows">Where it came from and where it went</h2>
+          <p class="hint" id="flows-hint"></p>
+        </div>
+        <div class="segmented" role="group" aria-label="Group by">
+          <button type="button" data-group="category" aria-pressed="true">By purpose</button>
+          <button type="button" data-group="who" aria-pressed="false">By who</button>
+        </div>
+      </div>
+      <div class="flows">
+        <div class="card"><h3>Money in</h3><table class="flow" id="flow-in"></table></div>
+        <div class="card"><h3>Money out</h3><table class="flow" id="flow-out"></table></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-lines">
+      <div class="section-head">
+        <div>
+          <h2 id="h-lines">Every line</h2>
+          <p class="hint" id="lines-hint">Select a line to see its note and source.</p>
+        </div>
+        <button type="button" class="link" id="clear-pick" hidden>Show all lines</button>
+      </div>
+      <div class="card">
+        <table class="lines-table" id="lines"></table>
+        <p class="empty" id="lines-empty" hidden>No lines match these filters.</p>
+      </div>
+    </section>
+
+    <footer class="about">
+      <h2>About this data</h2>
+      <p>Every figure comes from the IDA's monthly "financials" sheets, which the county posts in its Document Center.
+        Each sheet lists every deposit and payment for each of the IDA's bank accounts at Bank of Dade.</p>
+      <p id="about-checks"></p>
+      <p>The sheets print a payer or payee and a short description for each line, with no dates. Lines are sorted into
+        purposes by reading those descriptions, and different spellings of one name are shown as one name. Notes on
+        a few lines come from the IDA's meeting minutes, which are linked.</p>
+      <h3>Sources</h3>
+      <ul id="sources"></ul>
+      <h3>Download the data</h3>
+      <ul id="downloads"></ul>
+    </footer>
+
+    <p class="credit" id="credit" hidden></p>
+  </div>
+
+  <div class="tooltip viz-root" id="tooltip" role="status" hidden></div>
+  <script src="ida.js"></script>
+</body>
+</html>

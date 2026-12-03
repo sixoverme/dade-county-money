@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Where Dade's SPLOST Money Went</title>
+  <meta name="description" content="Every SPLOST project in Dade County since 2003: what voters were told, what was spent, and where the money went, from the county's own audits.">
+
+  <!-- Link previews. Set og:url and og:image to the real domain when the page goes live. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Where Dade's SPLOST Money Went">
+  <meta property="og:description" content="Every SPLOST project in Dade County since 2003: what voters were told, what was spent, and where the money went, from the county's own audits.">
+  <meta property="og:image" content="og-site.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <div class="page viz-root">
+
+    <div class="topbar">
+      <p class="eyebrow" id="jurisdiction"></p>
+      <div class="theme-toggle" role="group" aria-label="Color theme">
+        <button type="button" data-set-theme="light" aria-pressed="false">
+          <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <circle cx="8" cy="8" r="3"/>
+            <path d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3 3l1 1M12 12l1 1M3 13l1-1M12 4l1-1"/>
+          </svg>
+          Light
+        </button>
+        <button type="button" data-set-theme="dark" aria-pressed="false">
+          <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+            <path d="M13.5 9.5A5.5 5.5 0 0 1 6.5 2.5a5.5 5.5 0 1 0 7 7z"/>
+          </svg>
+          Dark
+        </button>
+      </div>
+    </div>
+
+    <nav class="sitenav" aria-label="Pages">
+      <a href="./">Overview</a>
+      <a href="budget.html">County budget</a>
+      <a href="splost.html" aria-current="page">SPLOST</a>
+      <a href="ida.html">IDA</a>
+    </nav>
+
+    <p class="notice" id="notice" hidden></p>
+
+    <header class="masthead">
+      <h1>Where Dade's SPLOST Money Went</h1>
+      <p class="lede" id="lede"></p>
+    </header>
+
+    <div class="round-pick">
+      <div class="segmented" role="group" aria-label="SPLOST round" id="rounds"></div>
+    </div>
+
+    <section aria-labelledby="h-summary">
+      <h2 id="h-summary" class="visually-hidden">Summary</h2>
+      <div class="tiles" id="tiles"></div>
+    </section>
+
+    <section aria-labelledby="h-projects">
+      <div class="section-head">
+        <div>
+          <h2 id="h-projects">Project by project</h2>
+          <p class="hint" id="projects-hint"></p>
+        </div>
+        <ul class="legend" id="projects-legend"></ul>
+      </div>
+      <div class="card">
+        <table class="projects" id="projects"></table>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-years">
+      <div class="section-head">
+        <div>
+          <h2 id="h-years">Spent each year</h2>
+          <p class="hint">Fiscal years run July to June.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="chart" id="years-chart"></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-notes" id="notes-section" hidden>
+      <h2 id="h-notes">Notes on the audits</h2>
+      <ul class="notes" id="notes"></ul>
+    </section>
+
+    <footer class="about">
+      <h2>About this data</h2>
+      <p>Every county audit includes a schedule of projects built with SPLOST, the one-cent sales tax voters approve
+        for a list of projects. It shows each project's original estimate, any revised estimate, and what was spent
+        before and during that year. This page reads that schedule from every audit the county posts as text, FY2012
+        through FY2025.</p>
+      <p>Each audit's projects add up to the total it prints. Each year's spending before the audit year equals the
+        previous audit's total, except where an audit restated earlier years. Those restatements are listed above.</p>
+      <h3>Sources</h3>
+      <ul id="sources"></ul>
+      <h3>Download the data</h3>
+      <ul id="downloads"></ul>
+    </footer>
+
+    <p class="credit" id="credit" hidden></p>
+  </div>
+
+  <div class="tooltip viz-root" id="tooltip" role="status" hidden></div>
+  <script src="common.js"></script>
+  <script src="splost.js"></script>
+</body>
+</html>

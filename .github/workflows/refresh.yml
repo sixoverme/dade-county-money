@@ -1,4 +1,4 @@
-name: Check for new IDA financials and publish
+name: Check for new county records and publish
 
 # Runs every morning. Publishes only when the data changed and every month still reconciles.
 
@@ -54,7 +54,7 @@ jobs:
             echo "publish=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          git commit -m "New IDA financials"
+          git commit -m "New county records"
           git push
           echo "publish=true" >> "$GITHUB_OUTPUT"
 

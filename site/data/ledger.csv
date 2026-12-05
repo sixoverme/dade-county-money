@@ -221,3 +221,23 @@ line_id,month,account,direction,who,payee_printed,memo,amount,category,ref,note,
 2026-08-G03,2026-08,General,in,Green Logging LLC,Green Logging,Project Hilltop Tree Cutting,8914.82,Timber sales (Project Hilltop),,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3288
 2026-08-G04,2026-08,General,in,Bank of Dade,Bank of Dade,Interest,42.09,Bank interest,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3288
 2026-08-G05,2026-08,General,out,Dade County,Dade County Commission,1/2 Year Services,17500.00,Payments to the county for services,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3288
+2026-09-C01,2026-09,Construction,in,Bank of Dade,Bank of Dade,Interest,3.75,Bank interest,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3314
+2026-09-G01,2026-09,General,in,Green Logging LLC,Green Logging,Project Hilltop Tree Cutting,2053.00,Timber sales (Project Hilltop),,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3314
+2026-09-G02,2026-09,General,in,Common Spirit,Common Spirit,Rent,6154.34,Rent from tenants,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3314
+2026-09-G03,2026-09,General,in,Vanguard,Vanguard,Rent,3000.00,Rent from tenants,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3314
+2026-09-G04,2026-09,General,in,Greatbatch LDT,Greatbatch LDT,Rent,1562.68,Rent from tenants,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3314
+2026-09-G05,2026-09,General,in,Greatbatch LDT,Greatbatch LDT,Rent,1562.68,Rent from tenants,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3314
+2026-09-G06,2026-09,General,in,Bank of Dade,Bank of Dade,Interest,41.53,Bank interest,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3314
+2026-09-G07,2026-09,General,out,Alliance for Dade,Alliance for Dade,Dues,100.00,Dues and memberships,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3314
+2026-09-G08,2026-09,General,out,Bank of Dade,Bank of Dade,Line of Credit - Appraisal & Fees,7621.00,Other,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3314
+2026-09-G09,2026-09,General,out,Bank of Dade,Bank of Dade,Line of Credit Interest,7618.35,Other,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3314
+2026-09-G10,2026-09,General,out,Trenton Telephone Company,Trenton Telephone Company,Telephone Expense,151.34,"Office, phone and bank fees",,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3314
+2026-10-C01,2026-10,Construction,in,Bank of Dade,Bank of Dade,Interest,1.35,Bank interest,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3313
+2026-10-C02,2026-10,Construction,out,Pape-Dawson,Pape-Dawson,Invoice 26072484,26627.00,Engineering and surveys,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3313
+2026-10-C03,2026-10,Construction,out,Pape-Dawson,Pape-Dawson,Invoice 26062771,13550.00,Engineering and surveys,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3313
+2026-10-G01,2026-10,General,in,Common Spirit,Common Spirit,Rent,6154.34,Rent from tenants,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3313
+2026-10-G02,2026-10,General,in,Common Spirit,Common Spirit,Rent,6154.34,Rent from tenants,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3313
+2026-10-G03,2026-10,General,in,Bank of Dade,Bank of Dade,Interest,43.29,Bank interest,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3313
+2026-10-G04,2026-10,General,out,City of Trenton,City of Trenton,Sewer Tap,382.50,Other,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3313
+2026-10-G05,2026-10,General,out,Trenton Telephone,Trenton Telephone,Telephone Bill,21.62,"Office, phone and bank fees",,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3313
+2026-10-G06,2026-10,General,out,Hwy 11 Graphics,Hwy 11 Graphics,Invoice 2577,1284.00,Other,,,,https://www.dadecounty-ga.gov/DocumentCenter/View/3313
